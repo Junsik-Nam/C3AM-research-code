@@ -1,0 +1,124 @@
+@prefix ex: <http://example.org/cam#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Blind_Hole_2x10 a ex:Hole,
+        ex:Machining_Feature ;
+    ex:featureType "Blind hole" ;
+    ex:hasOperation ex:Blind_Hole_2x10_Finishing,
+        ex:Blind_Hole_2x10_Roughing ;
+    ex:lengthX 2.0 ;
+    ex:lengthY 2.0 ;
+    ex:lengthZ 10.0 .
+
+ex:Circular_Pocket_1x2x3p5 a ex:Machining_Feature,
+        ex:Pocket ;
+    rdfs:label "Circular end pocket" ;
+    ex:featureType "Circular end pocket" ;
+    ex:hasOperation ex:Circular_Pocket_1x2x3p5_Finishing,
+        ex:Circular_Pocket_1x2x3p5_Roughing ;
+    ex:lengthX 1.0 ;
+    ex:lengthY 2.0 ;
+    ex:lengthZ 3.5 ;
+    ex:workMaterial "S45C" .
+
+ex:Slot_Circ_20x8x5 a ex:Machining_Feature,
+        ex:Slot ;
+    ex:featureType "Circular through slot" ;
+    ex:hasOperation ex:Slot_Circ_20x8x5_Finishing,
+        ex:Slot_Circ_20x8x5_Roughing ;
+    ex:lengthX 20.0 ;
+    ex:lengthY 8.0 ;
+    ex:lengthZ 5.0 .
+
+ex:Blind_Hole_2x10_Finishing a ex:Finishing,
+        ex:Operation ;
+    rdfs:label "finishing" ;
+    ex:usesCondition ex:CC_Finish_for_Blind_Hole_2x10_Finishing ;
+    ex:usesTool ex:Tool_Endmill_1mm_Finish_for_Blind_Hole_2x10 .
+
+ex:Blind_Hole_2x10_Roughing a ex:Operation,
+        ex:Roughing ;
+    rdfs:label "roughing" ;
+    ex:usesCondition ex:CC_Rough_for_Blind_Hole_2x10_Roughing ;
+    ex:usesTool ex:Tool_Endmill_1mm_Rough_for_Blind_Hole_2x10 .
+
+ex:CC_Finish_for_Blind_Hole_2x10_Finishing a ex:Cutting_Condition ;
+    ex:feed 400.0 ;
+    ex:spindleRPM 16000.0 ;
+    ex:stepdown 1.0 ;
+    ex:stepover 10.0 .
+
+ex:CC_Rough_for_Blind_Hole_2x10_Roughing a ex:Cutting_Condition ;
+    ex:feed 700.0 ;
+    ex:spindleRPM 18000.0 ;
+    ex:stepdown 1.0 ;
+    ex:stepover 20.0 .
+
+ex:CC_Slot_Circ_20x8x5_Finishing a ex:Cutting_Condition ;
+    ex:feed 800.0 ;
+    ex:spindleRPM 8000.0 ;
+    ex:stepdown 0.5 ;
+    ex:stepover 0.5 .
+
+ex:CC_Slot_Circ_20x8x5_Roughing a ex:Cutting_Condition ;
+    ex:feed 2000.0 ;
+    ex:spindleRPM 6000.0 ;
+    ex:stepdown 4.0 ;
+    ex:stepover 3.2 .
+
+ex:Circular_Pocket_1x2x3p5_Finishing a ex:Finishing,
+        ex:Operation ;
+    rdfs:label "finishing" ;
+    ex:strategy "micro_circular_finish_spring_pass" ;
+    ex:usesCondition ex:Cond_Circular_Pocket_1x2x3p5_Finishing_0p8mm ;
+    ex:usesTool ex:Tool_Endmill_0p8mm_for_Circular_Pocket_1x2x3p5 .
+
+ex:Circular_Pocket_1x2x3p5_Roughing a ex:Operation,
+        ex:Roughing ;
+    rdfs:label "roughing" ;
+    ex:strategy "helical_micro_trochoidal" ;
+    ex:usesCondition ex:Cond_Circular_Pocket_1x2x3p5_Roughing_0p8mm ;
+    ex:usesTool ex:Tool_Endmill_0p8mm_for_Circular_Pocket_1x2x3p5 .
+
+ex:Cond_Circular_Pocket_1x2x3p5_Finishing_0p8mm a ex:Cutting_Condition ;
+    ex:feed 200.0 ;
+    ex:spindleRPM 20000.0 ;
+    ex:stepdown 0.3 ;
+    ex:stepover 0.02 .
+
+ex:Cond_Circular_Pocket_1x2x3p5_Roughing_0p8mm a ex:Cutting_Condition ;
+    ex:feed 320.0 ;
+    ex:spindleRPM 20000.0 ;
+    ex:stepdown 0.25 ;
+    ex:stepover 0.08 .
+
+ex:Slot_Circ_20x8x5_Finishing a ex:Finishing,
+        ex:Operation ;
+    rdfs:label "slot_circ20x8x5_finishing" ;
+    ex:usesCondition ex:CC_Slot_Circ_20x8x5_Finishing ;
+    ex:usesTool ex:Tool_Endmill8_0 .
+
+ex:Slot_Circ_20x8x5_Roughing a ex:Operation,
+        ex:Roughing ;
+    rdfs:label "slot_circ20x8x5_roughing" ;
+    ex:usesCondition ex:CC_Slot_Circ_20x8x5_Roughing ;
+    ex:usesTool ex:Tool_Endmill8_0 .
+
+ex:Tool_Endmill_1mm_Finish_for_Blind_Hole_2x10 a ex:Tool ;
+    rdfs:label "Endmill 1 mm Finishing" ;
+    ex:toolDiameter 1.0 .
+
+ex:Tool_Endmill_1mm_Rough_for_Blind_Hole_2x10 a ex:Tool ;
+    rdfs:label "Endmill 1 mm Roughing" ;
+    ex:toolDiameter 1.0 .
+
+ex:Tool_Endmill8_0 a ex:Tool ;
+    rdfs:label "End Mill Ø8.0 (4F)" ;
+    ex:toolDiameter 8.0 .
+
+ex:Tool_Endmill_0p8mm_for_Circular_Pocket_1x2x3p5 a ex:Tool ;
+    rdfs:label "Endmill 0.8 mm" ;
+    ex:toolDiameter 0.8 ;
+    ex:toolType "endmill" .
+

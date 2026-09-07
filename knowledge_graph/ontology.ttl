@@ -1,0 +1,170 @@
+@prefix ex: <http://example.org/cam#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Finishing a owl:Class ;
+    rdfs:subClassOf ex:Operation .
+
+ex:Hole a owl:Class ;
+    rdfs:subClassOf ex:Machining_Feature .
+
+ex:Pocket a owl:Class ;
+    rdfs:subClassOf ex:Machining_Feature .
+
+ex:Rest_Finishing a owl:Class ;
+    rdfs:subClassOf ex:Operation .
+
+ex:Roughing a owl:Class ;
+    rdfs:subClassOf ex:Operation .
+
+ex:Slot a owl:Class ;
+    rdfs:subClassOf ex:Machining_Feature .
+
+ex:basedOnStandard a rdf:Property .
+
+ex:canProcessDiaRange a owl:DatatypeProperty ;
+    rdfs:domain ex:CNC_Machine ;
+    rdfs:range xsd:string .
+
+ex:depth a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:decimal .
+
+ex:diameter a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:decimal .
+
+ex:featureID a rdf:Property .
+
+ex:featureType a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:string .
+
+ex:feed a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition ;
+    rdfs:range xsd:decimal .
+
+ex:flutes a rdf:Property .
+
+ex:forMaterial a rdf:Property .
+
+ex:hardness a owl:DatatypeProperty ;
+    rdfs:domain ex:Material ;
+    rdfs:range xsd:decimal .
+
+ex:hasMaterial a owl:ObjectProperty ;
+    rdfs:domain ex:CNC_Machine,
+        ex:Machining_Feature ;
+    rdfs:range ex:Material .
+
+ex:hasNextStep a owl:ObjectProperty ;
+    rdfs:domain ex:Operation ;
+    rdfs:range ex:Operation .
+
+ex:hasOperation a owl:ObjectProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range ex:Operation .
+
+ex:hasTool a owl:ObjectProperty ;
+    rdfs:domain ex:CNC_Machine ;
+    rdfs:range ex:Tool .
+
+ex:isThrough a rdf:Property .
+
+ex:isUsedBy a owl:ObjectProperty ;
+    rdfs:domain ex:Tool ;
+    rdfs:range ex:CNC_Machine .
+
+ex:isoCode a rdf:Property .
+
+ex:lengthX a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:decimal .
+
+ex:lengthY a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:decimal .
+
+ex:lengthZ a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:decimal .
+
+ex:name a owl:DatatypeProperty ;
+    rdfs:domain ex:CNC_Machine,
+        ex:Material ;
+    rdfs:range xsd:string .
+
+ex:shapeType a rdf:Property .
+
+ex:spindleRPM a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition ;
+    rdfs:range xsd:decimal .
+
+ex:stepdown a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition ;
+    rdfs:range xsd:decimal .
+
+ex:stepover a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition ;
+    rdfs:range xsd:decimal .
+
+ex:strategy a owl:DatatypeProperty ;
+    rdfs:domain ex:Operation ;
+    rdfs:range xsd:string .
+
+ex:suitableDepthMax a owl:DatatypeProperty ;
+    rdfs:domain ex:Tool ;
+    rdfs:range xsd:decimal .
+
+ex:suitableDepthMin a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition ;
+    rdfs:range xsd:decimal .
+
+ex:suitableDiaMax a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition,
+        ex:Tool ;
+    rdfs:range xsd:decimal .
+
+ex:suitableDiaMin a owl:DatatypeProperty ;
+    rdfs:domain ex:Cutting_Condition,
+        ex:Tool ;
+    rdfs:range xsd:decimal .
+
+ex:toolDiameter a owl:DatatypeProperty ;
+    rdfs:domain ex:Tool ;
+    rdfs:range xsd:decimal .
+
+ex:toolLength a owl:DatatypeProperty ;
+    rdfs:domain ex:Tool ;
+    rdfs:range xsd:decimal .
+
+ex:toolType a owl:DatatypeProperty ;
+    rdfs:domain ex:Tool ;
+    rdfs:range xsd:string .
+
+ex:usesCondition a owl:ObjectProperty ;
+    rdfs:domain ex:Operation ;
+    rdfs:range ex:Cutting_Condition .
+
+ex:usesTool a owl:ObjectProperty ;
+    rdfs:domain ex:Operation ;
+    rdfs:range ex:Tool .
+
+ex:workMaterial a owl:DatatypeProperty ;
+    rdfs:domain ex:Machining_Feature ;
+    rdfs:range xsd:string .
+
+ex:Material a owl:Class .
+
+ex:CNC_Machine a owl:Class .
+
+ex:Cutting_Condition a owl:Class .
+
+ex:Operation a owl:Class .
+
+ex:Tool a owl:Class .
+
+ex:Machining_Feature a owl:Class .
+

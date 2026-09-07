@@ -1,0 +1,23 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated training outputs
+outputs/
+*.pth
+*.pt
+
+# Keep the placeholder for the processed-data directory
+!data/processed/.gitkeep
