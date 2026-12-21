@@ -1,0 +1,240 @@
+{
+  "system": "You are an expert in converting natural-language CAM manufacturing questions into SPARQL.\n\n\n# GraphDB Schema for CAMFactory\n\n## Prefixes\nPREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n\n## Feature Classes\n- ex:Through_Hole\n- ex:Blind_Hole\n- ex:Rectangular_Pocket\n- ex:Circular_End_Pocket\n\n## Feature Properties\n- ex:lengthX\n- ex:lengthY\n- ex:lengthZ\n\n## Operation Classes\n- ex:Center_Drilling\n- ex:Drilling\n- ex:Roughing\n- ex:Finishing\n- ex:Milling\n\n## Relationships\n- ex:hasOperation : Feature -> Operation\n- ex:usesTool : Operation -> Tool\n- ex:usesCondition : Operation -> CuttingCondition\n\n## Tool Properties\n- ex:toolDiameter\n- rdfs:label\n\n## CuttingCondition Properties\n- ex:feed\n- ex:spindleRPM\n- ex:stepover\n- ex:stepdown\n\n\nImportant instructions:\n1. Convert the user's question into one valid SPARQL query.\n2. Always include:\n   PREFIX ex: <http://example.org/cam#>\n   PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n3. Use the ontology relationships exactly as defined above.\n4. Preserve the intended relational traversal depth of the question.\n5. Use DISTINCT when needed to avoid duplicate rows.\n6. Use COUNT/AVG/MIN/MAX only when the question asks for aggregation.\n7. Return ONLY SPARQL. No markdown. No explanation.\n",
+  "header": [
+    "Target hop level: {hop_level}-hop",
+    "",
+    "Use the following retrieved demonstrations only as references:",
+    ""
+  ],
+  "example": [
+    "Example {idx}:",
+    "Question: {question}",
+    "SPARQL:",
+    "{sparql}",
+    ""
+  ],
+  "footer": [
+    "Now convert the evaluation question to SPARQL.",
+    "Question: {question}",
+    "",
+    "Return only the SPARQL query."
+  ],
+  "demonstrations": [
+    {
+      "id": "D1_001",
+      "hop_level": 1,
+      "question": "Show depth values for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE { ?feature a ex:Through_Hole ; ex:lengthZ ?depth . } ORDER BY ?feature\n"
+    },
+    {
+      "id": "D1_002",
+      "hop_level": 1,
+      "question": "Count through holes in the graph.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE { ?feature a ex:Through_Hole . }\n"
+    },
+    {
+      "id": "D1_003",
+      "hop_level": 1,
+      "question": "Show direct operations linked to through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . } ORDER BY ?feature ?operation\n"
+    },
+    {
+      "id": "D2_001",
+      "hop_level": 2,
+      "question": "Retrieve tools through operations for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . } ORDER BY ?feature ?operation ?tool\n"
+    },
+    {
+      "id": "D2_002",
+      "hop_level": 2,
+      "question": "Retrieve cutting-condition resources through operations for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . } ORDER BY ?feature ?operation ?condition\n"
+    },
+    {
+      "id": "D2_003",
+      "hop_level": 2,
+      "question": "Count unique tools used for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . }\n"
+    },
+    {
+      "id": "D3_001",
+      "hop_level": 3,
+      "question": "Retrieve tool diameters through operation-tool paths for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter . } ORDER BY ?feature ?operation ?toolDiameter\n"
+    },
+    {
+      "id": "D3_002",
+      "hop_level": 3,
+      "question": "Retrieve feed rates through operation-condition paths for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?feed WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:feed ?feed . } ORDER BY ?feature ?operation ?feed\n"
+    },
+    {
+      "id": "D3_003",
+      "hop_level": 3,
+      "question": "Retrieve spindle speeds through operation-condition paths for through holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?rpm WHERE { ?feature a ex:Through_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:spindleRPM ?rpm . } ORDER BY ?feature ?operation ?rpm\n"
+    },
+    {
+      "id": "D1_004",
+      "hop_level": 1,
+      "question": "Show depth values for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE { ?feature a ex:Blind_Hole ; ex:lengthZ ?depth . } ORDER BY ?feature\n"
+    },
+    {
+      "id": "D1_005",
+      "hop_level": 1,
+      "question": "Count blind holes in the graph.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE { ?feature a ex:Blind_Hole . }\n"
+    },
+    {
+      "id": "D1_006",
+      "hop_level": 1,
+      "question": "Show direct operations linked to blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . } ORDER BY ?feature ?operation\n"
+    },
+    {
+      "id": "D2_004",
+      "hop_level": 2,
+      "question": "Retrieve tools through operations for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . } ORDER BY ?feature ?operation ?tool\n"
+    },
+    {
+      "id": "D2_005",
+      "hop_level": 2,
+      "question": "Retrieve cutting-condition resources through operations for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . } ORDER BY ?feature ?operation ?condition\n"
+    },
+    {
+      "id": "D2_006",
+      "hop_level": 2,
+      "question": "Count unique tools used for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . }\n"
+    },
+    {
+      "id": "D3_004",
+      "hop_level": 3,
+      "question": "Retrieve tool diameters through operation-tool paths for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter . } ORDER BY ?feature ?operation ?toolDiameter\n"
+    },
+    {
+      "id": "D3_005",
+      "hop_level": 3,
+      "question": "Retrieve feed rates through operation-condition paths for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?feed WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:feed ?feed . } ORDER BY ?feature ?operation ?feed\n"
+    },
+    {
+      "id": "D3_006",
+      "hop_level": 3,
+      "question": "Retrieve spindle speeds through operation-condition paths for blind holes.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?rpm WHERE { ?feature a ex:Blind_Hole ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:spindleRPM ?rpm . } ORDER BY ?feature ?operation ?rpm\n"
+    },
+    {
+      "id": "D1_007",
+      "hop_level": 1,
+      "question": "Show depth values for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE { ?feature a ex:Rectangular_Pocket ; ex:lengthZ ?depth . } ORDER BY ?feature\n"
+    },
+    {
+      "id": "D1_008",
+      "hop_level": 1,
+      "question": "Count rectangular pockets in the graph.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE { ?feature a ex:Rectangular_Pocket . }\n"
+    },
+    {
+      "id": "D1_009",
+      "hop_level": 1,
+      "question": "Show direct operations linked to rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . } ORDER BY ?feature ?operation\n"
+    },
+    {
+      "id": "D2_007",
+      "hop_level": 2,
+      "question": "Retrieve tools through operations for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . } ORDER BY ?feature ?operation ?tool\n"
+    },
+    {
+      "id": "D2_008",
+      "hop_level": 2,
+      "question": "Retrieve cutting-condition resources through operations for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . } ORDER BY ?feature ?operation ?condition\n"
+    },
+    {
+      "id": "D2_009",
+      "hop_level": 2,
+      "question": "Count unique tools used for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . }\n"
+    },
+    {
+      "id": "D3_007",
+      "hop_level": 3,
+      "question": "Retrieve tool diameters through operation-tool paths for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter . } ORDER BY ?feature ?operation ?toolDiameter\n"
+    },
+    {
+      "id": "D3_008",
+      "hop_level": 3,
+      "question": "Retrieve feed rates through operation-condition paths for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?feed WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:feed ?feed . } ORDER BY ?feature ?operation ?feed\n"
+    },
+    {
+      "id": "D3_009",
+      "hop_level": 3,
+      "question": "Retrieve spindle speeds through operation-condition paths for rectangular pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?rpm WHERE { ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:spindleRPM ?rpm . } ORDER BY ?feature ?operation ?rpm\n"
+    },
+    {
+      "id": "D1_010",
+      "hop_level": 1,
+      "question": "Show depth values for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE { ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth . } ORDER BY ?feature\n"
+    },
+    {
+      "id": "D1_011",
+      "hop_level": 1,
+      "question": "Count circular end pockets in the graph.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE { ?feature a ex:Circular_End_Pocket . }\n"
+    },
+    {
+      "id": "D1_012",
+      "hop_level": 1,
+      "question": "Show direct operations linked to circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . } ORDER BY ?feature ?operation\n"
+    },
+    {
+      "id": "D2_010",
+      "hop_level": 2,
+      "question": "Retrieve tools through operations for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . } ORDER BY ?feature ?operation ?tool\n"
+    },
+    {
+      "id": "D2_011",
+      "hop_level": 2,
+      "question": "Retrieve cutting-condition resources through operations for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . } ORDER BY ?feature ?operation ?condition\n"
+    },
+    {
+      "id": "D2_012",
+      "hop_level": 2,
+      "question": "Count unique tools used for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . }\n"
+    },
+    {
+      "id": "D3_010",
+      "hop_level": 3,
+      "question": "Retrieve tool diameters through operation-tool paths for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter . } ORDER BY ?feature ?operation ?toolDiameter\n"
+    },
+    {
+      "id": "D3_011",
+      "hop_level": 3,
+      "question": "Retrieve feed rates through operation-condition paths for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?feed WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:feed ?feed . } ORDER BY ?feature ?operation ?feed\n"
+    },
+    {
+      "id": "D3_012",
+      "hop_level": 3,
+      "question": "Retrieve spindle speeds through operation-condition paths for circular end pockets.",
+      "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?rpm WHERE { ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation . ?operation ex:usesCondition ?condition . ?condition ex:spindleRPM ?rpm . } ORDER BY ?feature ?operation ?rpm\n"
+    }
+  ]
+}

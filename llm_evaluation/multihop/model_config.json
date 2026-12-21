@@ -1,0 +1,43 @@
+{
+  "gpt4o": {
+    "MODEL": "gpt-4o",
+    "TEMPERATURE": 0.0,
+    "NUM_PASSES": 5,
+    "TOP_K": 3,
+    "MAX_TOKENS": 1200
+  },
+  "gpt5": {
+    "MODEL": "gpt-5-2025-08-07",
+    "TEMPERATURE": "NOT SENT",
+    "REASONING_EFFORT": "minimal",
+    "NUM_PASSES": 5,
+    "TOP_K": 3,
+    "MAX_OUTPUT_TOKENS": 1200
+  },
+  "claude_sonnet45": {
+    "MODEL": "claude-sonnet-4-5-20250929",
+    "TEMPERATURE": 0.0,
+    "NUM_PASSES": 5,
+    "TOP_K": 3,
+    "MAX_TOKENS": 1200
+  },
+  "gemini37_flash": {
+    "MODEL": "gemini-3.7-flash",
+    "TEMPERATURE": 0.0,
+    "NUM_PASSES": 5,
+    "TOP_K": 3,
+    "MAX_OUTPUT_TOKENS": 1200
+  },
+  "llama31_70b": {
+    "MODEL": "meta-llama/Llama-3.1-70B-Instruct",
+    "TEMPERATURE": null,
+    "NUM_PASSES": 5,
+    "TOP_K": 3,
+    "MAX_NEW_TOKENS": 1200,
+    "DO_SAMPLE": false,
+    "QUANTIZATION": "nf4",
+    "DOUBLE_QUANT": true,
+    "COMPUTE_DTYPE": "bfloat16",
+    "LOAD_IN_4BIT": true
+  }
+}

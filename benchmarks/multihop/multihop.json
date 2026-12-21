@@ -1,0 +1,1305 @@
+[
+  {
+    "id": "H1_001",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all through holes and their X-dimensions.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?lengthX WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthX ?lengthX .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_002",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all through holes and their depths.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthZ ?depth .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_003",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "How many through holes are stored in the graph?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE {\n  ?feature a ex:Through_Hole .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_004",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum depth among all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?depth) AS ?minDepth) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_005",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum depth among all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?depth) AS ?maxDepth) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_006",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average depth of all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?depth) AS ?avgDepth) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_007",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum X-dimension among all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?lengthX) AS ?minX) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_008",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum X-dimension among all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?lengthX) AS ?maxX) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_009",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average X-dimension of all through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?lengthX) AS ?avgX) WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_010",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which operations are directly linked to through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n} ORDER BY ?feature ?operation\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_011",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all blind holes and their X-dimensions.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?lengthX WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthX ?lengthX .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_012",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all blind holes and their depths.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthZ ?depth .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_013",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "How many blind holes are stored in the graph?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE {\n  ?feature a ex:Blind_Hole .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_014",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum depth among all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?depth) AS ?minDepth) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_015",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum depth among all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?depth) AS ?maxDepth) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_016",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average depth of all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?depth) AS ?avgDepth) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_017",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum X-dimension among all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?lengthX) AS ?minX) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_018",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum X-dimension among all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?lengthX) AS ?maxX) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_019",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average X-dimension of all blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?lengthX) AS ?avgX) WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_020",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which operations are directly linked to blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n} ORDER BY ?feature ?operation\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_021",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all rectangular pockets and their X-dimensions.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?lengthX WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthX ?lengthX .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_022",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all rectangular pockets and their depths.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthZ ?depth .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_023",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "How many rectangular pockets are stored in the graph?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE {\n  ?feature a ex:Rectangular_Pocket .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_024",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum depth among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?depth) AS ?minDepth) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_025",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum depth among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?depth) AS ?maxDepth) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_026",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average depth of all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?depth) AS ?avgDepth) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_027",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum X-dimension among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?lengthX) AS ?minX) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_028",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum X-dimension among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?lengthX) AS ?maxX) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_029",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average X-dimension of all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?lengthX) AS ?avgX) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_030",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which operations are directly linked to rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n} ORDER BY ?feature ?operation\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_031",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all circular end pockets and their X-dimensions.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?lengthX WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthX ?lengthX .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_032",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all circular end pockets and their depths.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?depth WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_033",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "How many circular end pockets are stored in the graph?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?feature) AS ?count) WHERE {\n  ?feature a ex:Circular_End_Pocket .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_034",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum depth among all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?depth) AS ?minDepth) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_035",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum depth among all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?depth) AS ?maxDepth) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_036",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average depth of all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?depth) AS ?avgDepth) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_037",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum X-dimension among all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?lengthX) AS ?minX) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_038",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum X-dimension among all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?lengthX) AS ?maxX) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_039",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average X-dimension of all circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?lengthX) AS ?avgX) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthX ?lengthX .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_040",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which operations are directly linked to circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n} ORDER BY ?feature ?operation\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_041",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "List all rectangular pockets and their Y-dimensions.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?lengthY WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthY ?lengthY .\n} ORDER BY ?feature\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_042",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the minimum Y-dimension among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?lengthY) AS ?minY) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthY ?lengthY .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_043",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the maximum Y-dimension among all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MAX(?lengthY) AS ?maxY) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthY ?lengthY .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_044",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "What is the average Y-dimension of all rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (AVG(?lengthY) AS ?avgY) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthY ?lengthY .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_045",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which through hole has the greatest depth?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?depth WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthZ ?depth .\n} ORDER BY DESC(?depth) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_046",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which blind hole has the greatest depth?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?depth WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthZ ?depth .\n} ORDER BY DESC(?depth) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_047",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which circular end pocket has the greatest depth?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?depth WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:lengthZ ?depth .\n} ORDER BY DESC(?depth) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_048",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which through hole has the largest X-dimension?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?lengthX WHERE {\n  ?feature a ex:Through_Hole ; ex:lengthX ?lengthX .\n} ORDER BY DESC(?lengthX) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_049",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which blind hole has the smallest X-dimension?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?lengthX WHERE {\n  ?feature a ex:Blind_Hole ; ex:lengthX ?lengthX .\n} ORDER BY ASC(?lengthX) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H1_050",
+    "hop_level": 1,
+    "difficulty": "easy",
+    "question": "Which rectangular pocket has the largest X-dimension?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?feature ?lengthX WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:lengthX ?lengthX .\n} ORDER BY DESC(?lengthX) LIMIT 1\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_001",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by operations associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_002",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by operations associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_003",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct tools are connected to operations for through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_004",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many cutting-condition resources are linked to operations for through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?condition) AS ?conditionCount) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_005",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct tools are used by machining operations associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?tool WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\nORDER BY ?tool\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_tool_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_006",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct cutting-condition resources are used by machining operations associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?condition WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\nORDER BY ?condition\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_condition_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_007",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-tool pairs occur for through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?tool WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_008",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-condition pairs occur for through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?condition WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_009",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Count the distinct operation-tool combinations used for through holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?pairCount) WHERE { { SELECT DISTINCT ?operation ?tool WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} } }\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_010",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked cutting-condition resources are associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_011",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by operations associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_012",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by operations associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_013",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct tools are connected to operations for blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_014",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many cutting-condition resources are linked to operations for blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?condition) AS ?conditionCount) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_015",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct tools are used by machining operations associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?tool WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\nORDER BY ?tool\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_tool_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_016",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct cutting-condition resources are used by machining operations associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?condition WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\nORDER BY ?condition\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_condition_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_017",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-tool pairs occur for blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?tool WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_018",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-condition pairs occur for blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?condition WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_019",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked tools are associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_020",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Count the distinct operation-condition combinations used for blind holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?pairCount) WHERE { { SELECT DISTINCT ?operation ?condition WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} } }\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_021",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_022",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_023",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct tools are connected to operations for rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_024",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many cutting-condition resources are linked to operations for rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?condition) AS ?conditionCount) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_025",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct tools are used by machining operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?tool WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\nORDER BY ?tool\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_tool_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_026",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct cutting-condition resources are used by machining operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?condition WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\nORDER BY ?condition\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_condition_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_027",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-tool pairs occur for rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?tool WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_028",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-condition pairs occur for rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?condition WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_029",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked tools are associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_030",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked cutting-condition resources are associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_031",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_032",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_033",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct tools are connected to operations for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?tool) AS ?toolCount) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_034",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many cutting-condition resources are linked to operations for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?condition) AS ?conditionCount) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_035",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct tools are used by machining operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?tool WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\nORDER BY ?tool\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_tool_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_036",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct cutting-condition resources are used by machining operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?condition WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\nORDER BY ?condition\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_condition_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_037",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-tool pairs occur for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?tool WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_038",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which operation-condition pairs occur for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?operation ?condition WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_039",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked tools are associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_040",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "How many distinct operations with linked cutting-condition resources are associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Simplified from nested COUNT pair-combination form after pilot showed repeated H2 syntax failures."
+  },
+  {
+    "id": "H2_041",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are reached through the machining operations of through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Through_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_042",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by drilling operations for through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation a ex:Drilling ; ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_043",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are reached through the machining operations of blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Blind_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_044",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are reached through the machining operations of blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Blind_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_045",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct tools are used by machining operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?tool WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n}\nORDER BY ?tool\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_tool_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_046",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which distinct cutting-condition resources are used by machining operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?condition WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n}\nORDER BY ?condition\n",
+    "expected_answer": "execution_result",
+    "query_profile": "medium_clear_condition_endpoint",
+    "calibration_note": "v13: simplified to a clear 2-hop endpoint query."
+  },
+  {
+    "id": "H2_047",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by roughing operations for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Roughing ; ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_048",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which tools are used by finishing operations for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?tool WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Finishing ; ex:usesTool ?tool .\n} ORDER BY ?feature ?operation ?tool\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_049",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by roughing operations for rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Roughing ; ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H2_050",
+    "hop_level": 2,
+    "difficulty": "medium",
+    "question": "Which cutting-condition resources are used by finishing operations for circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?condition WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Finishing ; ex:usesCondition ?condition .\n} ORDER BY ?feature ?operation ?condition\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_001",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-tool-tool-diameter combinations used for through holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?tool ?toolDiameter WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool .\n      ?tool ex:toolDiameter ?toolDiameter .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_002",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-condition-feed combinations used for through holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?condition ?feed WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesCondition ?condition .\n      ?condition ex:feed ?feed .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_003",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-condition-spindle-speed combinations used for through holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?condition ?rpm WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesCondition ?condition .\n      ?condition ex:spindleRPM ?rpm .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_004",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among the tools involved in through-hole machining, determine which tool diameter is associated with the greatest mean spindle speed across its operations, and report the corresponding mean feed rate for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgRPM (AVG(?feed) AS ?avgFeed) WHERE {\n  { SELECT ?toolDiameter (AVG(?rpm) AS ?avgRPM) WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:spindleRPM ?rpm .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgRPM) LIMIT 1 }\n  ?feature2 a ex:Through_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter .\n  ?condition2 ex:feed ?feed .\n} GROUP BY ?toolDiameter ?avgRPM",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_average",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_top_avg_rpm_then_avg_feed"
+  },
+  {
+    "id": "H3_005",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For operations associated with through holes, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_max",
+    "calibration_note": "Semantic fine-tuning only: replaced a simpler 3-hop endpoint query with a non-nested dual-branch Tool+Condition query requiring grouped aggregation. Designed to increase semantic construction difficulty without intentionally adding nested-query syntax failures."
+  },
+  {
+    "id": "H3_006",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "For through-hole machining, identify the tool diameter that is used by the largest number of distinct operations, then report the average spindle speed of those operations.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?operationCount (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?operationCount) LIMIT 1 }\n  ?feature2 a ex:Through_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?operationCount",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_most_ops_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_007",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For machining operations associated with through holes, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_grouped_max",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_008",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Considering through-hole operations, find the tool diameter whose operations run at the lowest mean feed rate, and give the highest spindle speed observed for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (MAX(?rpm) AS ?maxRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY ASC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Through_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_lowest_avg_feed_then_max_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_009",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What is the minimum feed rate used for operations associated with through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?feed) AS ?minFeed) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n  ?condition ex:feed ?feed .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_010",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Which tool diameter used in through-hole machining corresponds to the highest mean feed rate, and what is the mean spindle speed for operations using that diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Through_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_top_avg_feed_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_011",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-tool-tool-diameter combinations used for blind holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?tool ?toolDiameter WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool .\n      ?tool ex:toolDiameter ?toolDiameter .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_012",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among tool diameters used for through-hole machining, identify the one whose associated operations span the widest spindle-speed range, and report that range.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ((MAX(?rpm) - MIN(?rpm)) AS ?rpmRange) WHERE {\n  ?feature a ex:Through_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter . ?condition ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ORDER BY DESC(?rpmRange) LIMIT 1",
+    "expected_answer": "execution_result",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_widest_rpm_range"
+  },
+  {
+    "id": "H3_013",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-condition-spindle-speed combinations used for blind holes.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?condition ?rpm WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesCondition ?condition .\n      ?condition ex:spindleRPM ?rpm .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_014",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among the tools involved in blind-hole machining, determine which tool diameter is associated with the greatest mean spindle speed across its operations, and report the corresponding mean feed rate for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgRPM (AVG(?feed) AS ?avgFeed) WHERE {\n  { SELECT ?toolDiameter (AVG(?rpm) AS ?avgRPM) WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:spindleRPM ?rpm .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgRPM) LIMIT 1 }\n  ?feature2 a ex:Blind_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter .\n  ?condition2 ex:feed ?feed .\n} GROUP BY ?toolDiameter ?avgRPM",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_average",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_top_avg_rpm_then_avg_feed"
+  },
+  {
+    "id": "H3_015",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For operations associated with blind holes, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_max",
+    "calibration_note": "Semantic fine-tuning only: replaced a simpler 3-hop endpoint query with a non-nested dual-branch Tool+Condition query requiring grouped aggregation. Designed to increase semantic construction difficulty without intentionally adding nested-query syntax failures."
+  },
+  {
+    "id": "H3_016",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "For blind-hole machining, identify the tool diameter that is used by the largest number of distinct operations, then report the average spindle speed of those operations.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?operationCount (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?operationCount) LIMIT 1 }\n  ?feature2 a ex:Blind_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?operationCount",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_most_ops_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_017",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For machining operations associated with blind holes, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_grouped_max",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_018",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Considering blind-hole operations, find the tool diameter whose operations run at the lowest mean feed rate, and give the highest spindle speed observed for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (MAX(?rpm) AS ?maxRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY ASC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Blind_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_lowest_avg_feed_then_max_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_019",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What is the minimum feed rate used for operations associated with blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?feed) AS ?minFeed) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n  ?condition ex:feed ?feed .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_020",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Which tool diameter used in blind-hole machining corresponds to the highest mean feed rate, and what is the mean spindle speed for operations using that diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Blind_Hole ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_top_avg_feed_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_021",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-tool-tool-diameter combinations used for rectangular pockets.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?tool ?toolDiameter WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool .\n      ?tool ex:toolDiameter ?toolDiameter .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_022",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among tool diameters used for blind-hole machining, identify the one whose associated operations span the widest spindle-speed range, and report that range.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ((MAX(?rpm) - MIN(?rpm)) AS ?rpmRange) WHERE {\n  ?feature a ex:Blind_Hole ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter . ?condition ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ORDER BY DESC(?rpmRange) LIMIT 1",
+    "expected_answer": "execution_result",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_widest_rpm_range"
+  },
+  {
+    "id": "H3_023",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-condition-spindle-speed combinations used for rectangular pockets.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?condition ?rpm WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesCondition ?condition .\n      ?condition ex:spindleRPM ?rpm .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_024",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among the tools involved in rectangular-pocket machining, determine which tool diameter is associated with the greatest mean spindle speed across its operations, and report the corresponding mean feed rate for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgRPM (AVG(?feed) AS ?avgFeed) WHERE {\n  { SELECT ?toolDiameter (AVG(?rpm) AS ?avgRPM) WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:spindleRPM ?rpm .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgRPM) LIMIT 1 }\n  ?feature2 a ex:Rectangular_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter .\n  ?condition2 ex:feed ?feed .\n} GROUP BY ?toolDiameter ?avgRPM",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_average",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_top_avg_rpm_then_avg_feed"
+  },
+  {
+    "id": "H3_025",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For operations associated with rectangular pockets, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_max",
+    "calibration_note": "Semantic fine-tuning only: replaced a simpler 3-hop endpoint query with a non-nested dual-branch Tool+Condition query requiring grouped aggregation. Designed to increase semantic construction difficulty without intentionally adding nested-query syntax failures."
+  },
+  {
+    "id": "H3_026",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "For rectangular-pocket machining, identify the tool diameter that is used by the largest number of distinct operations, then report the average spindle speed of those operations.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?operationCount (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?operationCount) LIMIT 1 }\n  ?feature2 a ex:Rectangular_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?operationCount",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_most_ops_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_027",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For machining operations associated with rectangular pockets, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_grouped_max",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_028",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Considering rectangular-pocket operations, find the tool diameter whose operations run at the lowest mean feed rate, and give the highest spindle speed observed for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (MAX(?rpm) AS ?maxRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY ASC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Rectangular_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_lowest_avg_feed_then_max_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_029",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What is the minimum feed rate used for operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?feed) AS ?minFeed) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n  ?condition ex:feed ?feed .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_030",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Which tool diameter used in rectangular-pocket machining corresponds to the highest mean feed rate, and what is the mean spindle speed for operations using that diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Rectangular_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_top_avg_feed_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_031",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-tool-tool-diameter combinations used for circular end pockets.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?tool ?toolDiameter WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool .\n      ?tool ex:toolDiameter ?toolDiameter .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_032",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among tool diameters used for rectangular-pocket machining, identify the one whose associated operations span the widest spindle-speed range, and report that range.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ((MAX(?rpm) - MIN(?rpm)) AS ?rpmRange) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter . ?condition ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ORDER BY DESC(?rpmRange) LIMIT 1",
+    "expected_answer": "execution_result",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_widest_rpm_range"
+  },
+  {
+    "id": "H3_033",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "Count the distinct operation-condition-spindle-speed combinations used for circular end pockets.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?combinationCount) WHERE {\n  {\n    SELECT DISTINCT ?operation ?condition ?rpm WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesCondition ?condition .\n      ?condition ex:spindleRPM ?rpm .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "calibration_note": "Hard 3-hop nested COUNT/subquery form added during pilot calibration based on historically failure-prone syntax pattern."
+  },
+  {
+    "id": "H3_034",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among the tools involved in circular-end-pocket machining, determine which tool diameter is associated with the greatest mean spindle speed across its operations, and report the corresponding mean feed rate for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgRPM (AVG(?feed) AS ?avgFeed) WHERE {\n  { SELECT ?toolDiameter (AVG(?rpm) AS ?avgRPM) WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:spindleRPM ?rpm .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgRPM) LIMIT 1 }\n  ?feature2 a ex:Circular_End_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter .\n  ?condition2 ex:feed ?feed .\n} GROUP BY ?toolDiameter ?avgRPM",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_average",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking.",
+    "query_profile": "hardplus_top_avg_rpm_then_avg_feed"
+  },
+  {
+    "id": "H3_035",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For operations associated with circular end pockets, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "semantic_challenge": "dual_branch_join_plus_grouped_max",
+    "calibration_note": "Semantic fine-tuning only: replaced a simpler 3-hop endpoint query with a non-nested dual-branch Tool+Condition query requiring grouped aggregation. Designed to increase semantic construction difficulty without intentionally adding nested-query syntax failures."
+  },
+  {
+    "id": "H3_036",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "For circular-end-pocket machining, identify the tool diameter that is used by the largest number of distinct operations, then report the average spindle speed of those operations.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?operationCount (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (COUNT(DISTINCT ?operation) AS ?operationCount) WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool . ?tool ex:toolDiameter ?toolDiameter .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?operationCount) LIMIT 1 }\n  ?feature2 a ex:Circular_End_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?operationCount",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_most_ops_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_037",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For machining operations associated with circular end pockets, what is the maximum spindle speed for each tool diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (MAX(?rpm) AS ?maxRPM) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:spindleRPM ?rpm .\n}\nGROUP BY ?toolDiameter\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_grouped_max",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_038",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Considering circular-end-pocket operations, find the tool diameter whose operations run at the lowest mean feed rate, and give the highest spindle speed observed for operations using that diameter.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (MAX(?rpm) AS ?maxRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY ASC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Circular_End_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_lowest_avg_feed_then_max_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_039",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What is the minimum feed rate used for operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (MIN(?feed) AS ?minFeed) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n  ?condition ex:feed ?feed .\n}\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_040",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Which tool diameter used in circular-end-pocket machining corresponds to the highest mean feed rate, and what is the mean spindle speed for operations using that diameter?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ?avgFeed (AVG(?rpm) AS ?avgRPM) WHERE {\n  { SELECT ?toolDiameter (AVG(?feed) AS ?avgFeed) WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter . ?condition ex:feed ?feed .\n    } GROUP BY ?toolDiameter ORDER BY DESC(?avgFeed) LIMIT 1 }\n  ?feature2 a ex:Circular_End_Pocket ; ex:hasOperation ?operation2 .\n  ?operation2 ex:usesTool ?tool2 ; ex:usesCondition ?condition2 .\n  ?tool2 ex:toolDiameter ?toolDiameter . ?condition2 ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ?avgFeed",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_top_avg_feed_then_avg_rpm",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_041",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What tool diameters are reached through the machining operations of through holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE {\n  ?feature a ex:Through_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n  ?tool ex:toolDiameter ?toolDiameter .\n} ORDER BY ?feature ?operation ?toolDiameter\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_042",
+    "hop_level": 3,
+    "difficulty": "hard+",
+    "question": "Among tool diameters used for circular-end-pocket machining, identify the one whose associated operations span the widest spindle-speed range, and report that range.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter ((MAX(?rpm) - MIN(?rpm)) AS ?rpmRange) WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ; ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter . ?condition ex:spindleRPM ?rpm .\n} GROUP BY ?toolDiameter ORDER BY DESC(?rpmRange) LIMIT 1",
+    "expected_answer": "execution_result",
+    "query_profile": "hardplus_widest_rpm_range",
+    "calibration_note": "v16 hard+ design: clear but less operator-explicit wording with cross-branch and/or two-stage aggregation/ranking."
+  },
+  {
+    "id": "H3_043",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What spindle speeds are reached through the machining operations of blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?rpm WHERE {\n  ?feature a ex:Blind_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesCondition ?condition .\n  ?condition ex:spindleRPM ?rpm .\n} ORDER BY ?feature ?operation ?rpm\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_044",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What tool diameters are reached through the machining operations of blind holes?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE {\n  ?feature a ex:Blind_Hole ;\n           ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool .\n  ?tool ex:toolDiameter ?toolDiameter .\n} ORDER BY ?feature ?operation ?toolDiameter\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_045",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What feed rates are used for roughing rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?feed WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Roughing ; ex:usesCondition ?condition .\n  ?condition ex:feed ?feed .\n} ORDER BY ?feature ?operation ?feed\n",
+    "expected_answer": "execution_result"
+  },
+  {
+    "id": "H3_046",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "How many distinct tool-diameter and feed-rate combinations are used by machining operations associated with rectangular pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?pairCount) WHERE {\n  {\n    SELECT DISTINCT ?toolDiameter ?feed WHERE {\n      ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ;\n                 ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:feed ?feed .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_nested_count",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_047",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "How many distinct tool-diameter and spindle-speed combinations are used by machining operations associated with circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT (COUNT(*) AS ?pairCount) WHERE {\n  {\n    SELECT DISTINCT ?toolDiameter ?rpm WHERE {\n      ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n      ?operation ex:usesTool ?tool ;\n                 ex:usesCondition ?condition .\n      ?tool ex:toolDiameter ?toolDiameter .\n      ?condition ex:spindleRPM ?rpm .\n    }\n  }\n}\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_dual_branch_nested_count",
+    "calibration_note": "v13: strengthened with dual-branch semantic composition."
+  },
+  {
+    "id": "H3_048",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For machining operations associated with rectangular pockets, list each tool diameter whose average feed rate is greater than the overall average feed rate for rectangular pockets, together with that tool diameter's average feed rate.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter (AVG(?feed) AS ?avgFeedByTool) WHERE {\n  ?feature a ex:Rectangular_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:feed ?feed .\n  {\n    SELECT (AVG(?feed2) AS ?overallAvgFeed) WHERE {\n      ?feature2 a ex:Rectangular_Pocket ; ex:hasOperation ?operation2 .\n      ?operation2 ex:usesCondition ?condition2 .\n      ?condition2 ex:feed ?feed2 .\n    }\n  }\n}\nGROUP BY ?toolDiameter ?overallAvgFeed\nHAVING(AVG(?feed) > ?overallAvgFeed)\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_group_by_having_subquery",
+    "calibration_note": "v15 final hard-composition design: 3-hop only; requires compositional SPARQL such as subquery-dependent filtering, GROUP BY/HAVING, or cross-branch aggregation."
+  },
+  {
+    "id": "H3_049",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "For each tool diameter used in machining operations associated with circular end pockets, report both the average feed rate for that tool diameter and the overall average feed rate across all circular end pocket operations.",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT ?toolDiameter\n       (AVG(?feed) AS ?avgFeedByTool)\n       ?overallAvgFeed\nWHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation ex:usesTool ?tool ;\n             ex:usesCondition ?condition .\n  ?tool ex:toolDiameter ?toolDiameter .\n  ?condition ex:feed ?feed .\n\n  {\n    SELECT (AVG(?feed2) AS ?overallAvgFeed) WHERE {\n      ?feature2 a ex:Circular_End_Pocket ; ex:hasOperation ?operation2 .\n      ?operation2 ex:usesCondition ?condition2 .\n      ?condition2 ex:feed ?feed2 .\n    }\n  }\n}\nGROUP BY ?toolDiameter ?overallAvgFeed\nORDER BY ?toolDiameter\n",
+    "expected_answer": "execution_result",
+    "query_profile": "hard_subquery_grouped_comparison_nonempty",
+    "calibration_note": "v15b technical fix: preserves hard compositional structure while removing a data-dependent HAVING/FILTER condition that produced an empty ground-truth result."
+  },
+  {
+    "id": "H3_050",
+    "hop_level": 3,
+    "difficulty": "hard",
+    "question": "What tool diameters are used for finishing circular end pockets?",
+    "ground_truth_sparql": "PREFIX ex: <http://example.org/cam#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nSELECT DISTINCT ?feature ?operation ?toolDiameter WHERE {\n  ?feature a ex:Circular_End_Pocket ; ex:hasOperation ?operation .\n  ?operation a ex:Finishing ; ex:usesTool ?tool .\n  ?tool ex:toolDiameter ?toolDiameter .\n} ORDER BY ?feature ?operation ?toolDiameter\n",
+    "expected_answer": "execution_result"
+  }
+]
