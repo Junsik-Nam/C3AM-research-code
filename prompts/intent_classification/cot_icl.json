@@ -1,0 +1,41 @@
+{
+  "strategy": "cot_few_shot",
+  "level": "category",
+  "variants": [
+    {
+      "profile": "standard",
+      "models": [
+        "GPT-4o",
+        "GPT-5",
+        "Gemini 3.7 Flash",
+        "Llama 3.1 70B"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify into: Feature Recognition, Toolpath Generation, or PowerMILL Command.\n\nExamples with reasoning:\n\nQ: \"Show all pocket features\"\nThink: recognizing features -> Feature Recognition\nA: Feature Recognition\n\nQ: \"Generate an adaptive clearing toolpath\"\nThink: generating a toolpath -> Toolpath Generation\nA: Toolpath Generation\n\nQ: \"Recognize holes and drill them\"\nThink: recognize + generate toolpaths -> Toolpath Generation\nA: Toolpath Generation\n\nQ: \"Set the origin on the top face\"\nThink: workplane/coordinate setup -> PowerMILL Command\nA: PowerMILL Command\n\nQ: \"Create a new 8mm drill\"\nThink: tool creation -> PowerMILL Command\nA: PowerMILL Command\n\nQ: \"Run ViewMill to check the surface\"\nThink: simulation -> PowerMILL Command\nA: PowerMILL Command\n\nNow classify:\nQ: \"{question}\"\nThink: [brief reasoning]\nA:",
+      "example_questions": [
+        "Show all pocket features",
+        "Generate an adaptive clearing toolpath",
+        "Recognize holes and drill them",
+        "Set the origin on the top face",
+        "Create a new 8mm drill",
+        "Run ViewMill to check the surface"
+      ]
+    },
+    {
+      "profile": "claude_final",
+      "models": [
+        "Claude Sonnet 4.5"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify into: Feature Recognition, Toolpath Generation, or PowerMILL Command.\n\nExamples with reasoning:\n\nQ: \"Show all pocket features\"\nThink: recognizing features -> Feature Recognition\nFINAL: Feature Recognition\n\nQ: \"Generate an adaptive clearing toolpath\"\nThink: generating a toolpath -> Toolpath Generation\nFINAL: Toolpath Generation\n\nQ: \"Recognize holes and drill them\"\nThink: recognize + generate toolpaths -> Toolpath Generation\nFINAL: Toolpath Generation\n\nQ: \"Set the origin on the top face\"\nThink: workplane/coordinate setup -> PowerMILL Command\nFINAL: PowerMILL Command\n\nQ: \"Create a new 8mm drill\"\nThink: tool creation -> PowerMILL Command\nFINAL: PowerMILL Command\n\nQ: \"Run ViewMill to check the surface\"\nThink: simulation -> PowerMILL Command\nFINAL: PowerMILL Command\n\nNow classify:\nQ: \"{question}\"\nThink briefly, then put the final classification on the last line exactly as one of:\nFINAL: Feature Recognition\nFINAL: Toolpath Generation\nFINAL: PowerMILL Command",
+      "example_questions": [
+        "Show all pocket features",
+        "Generate an adaptive clearing toolpath",
+        "Recognize holes and drill them",
+        "Set the origin on the top face",
+        "Create a new 8mm drill",
+        "Run ViewMill to check the surface"
+      ]
+    }
+  ]
+}

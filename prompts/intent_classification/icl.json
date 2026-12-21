@@ -1,0 +1,45 @@
+{
+  "strategy": "few_shot",
+  "level": "category",
+  "variants": [
+    {
+      "profile": "standard",
+      "models": [
+        "GPT-4o",
+        "GPT-5",
+        "Gemini 3.7 Flash",
+        "Llama 3.1 70B"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify CAD/CAM questions into exactly one of:\nFeature Recognition, Toolpath Generation, PowerMILL Command.\n\nExamples:\n1. \"Show me all pocket features\" -> Feature Recognition\n2. \"Find machinable features from the current axis\" -> Feature Recognition\n3. \"Generate a roughing toolpath for this pocket\" -> Toolpath Generation\n4. \"Recognize holes and create drilling operations\" -> Toolpath Generation\n5. \"Set the workplane on the top face\" -> PowerMILL Command\n6. \"Create a new 10mm ball nose end mill\" -> PowerMILL Command\n7. \"Open ViewMill to check the result\" -> PowerMILL Command\n8. \"Generate NC code for this toolpath\" -> PowerMILL Command\n\nQuestion: \"{question}\"\nAnswer:",
+      "example_questions": [
+        "Show me all pocket features",
+        "Find machinable features from the current axis",
+        "Generate a roughing toolpath for this pocket",
+        "Recognize holes and create drilling operations",
+        "Set the workplane on the top face",
+        "Create a new 10mm ball nose end mill",
+        "Open ViewMill to check the result",
+        "Generate NC code for this toolpath"
+      ]
+    },
+    {
+      "profile": "claude_final",
+      "models": [
+        "Claude Sonnet 4.5"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify CAD/CAM questions into exactly one of:\nFeature Recognition, Toolpath Generation, PowerMILL Command.\n\nExamples:\n1. \"Show me all pocket features\" -> FINAL: Feature Recognition\n2. \"Find machinable features from the current axis\" -> FINAL: Feature Recognition\n3. \"Generate a roughing toolpath for this pocket\" -> FINAL: Toolpath Generation\n4. \"Recognize holes and create drilling operations\" -> FINAL: Toolpath Generation\n5. \"Set the workplane on the top face\" -> FINAL: PowerMILL Command\n6. \"Create a new 10mm ball nose end mill\" -> FINAL: PowerMILL Command\n7. \"Open ViewMill to check the result\" -> FINAL: PowerMILL Command\n8. \"Generate NC code for this toolpath\" -> FINAL: PowerMILL Command\n\nQuestion: \"{question}\"\nReturn exactly one line and nothing else.\nThe line must be exactly one of:\nFINAL: Feature Recognition\nFINAL: Toolpath Generation\nFINAL: PowerMILL Command",
+      "example_questions": [
+        "Show me all pocket features",
+        "Find machinable features from the current axis",
+        "Generate a roughing toolpath for this pocket",
+        "Recognize holes and create drilling operations",
+        "Set the workplane on the top face",
+        "Create a new 10mm ball nose end mill",
+        "Open ViewMill to check the result",
+        "Generate NC code for this toolpath"
+      ]
+    }
+  ]
+}

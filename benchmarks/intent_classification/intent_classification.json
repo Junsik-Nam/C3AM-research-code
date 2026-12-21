@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "C001",
+    "pair_id": "P001",
+    "variant": "original",
+    "question": "Identify all holes in this model",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V001",
+    "pair_id": "P001",
+    "variant": "paraphrase",
+    "question": "can you just find all the holes in this thing",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C002",
+    "pair_id": "P002",
+    "variant": "original",
+    "question": "Show me all pocket features in the part",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V002",
+    "pair_id": "P002",
+    "variant": "paraphrase",
+    "question": "show me the pockets real quick",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C003",
+    "pair_id": "P003",
+    "variant": "original",
+    "question": "Detect cylindrical features larger than 10mm in diameter",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V003",
+    "pair_id": "P003",
+    "variant": "paraphrase",
+    "question": "detect cyl feats over 10mm dia",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C004",
+    "pair_id": "P004",
+    "variant": "original",
+    "question": "Find all boss features on this casting",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V004",
+    "pair_id": "P004",
+    "variant": "paraphrase",
+    "question": "where are the boss features on this casting?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C005",
+    "pair_id": "P005",
+    "variant": "original",
+    "question": "What geometric features are present in this CAD model",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V005",
+    "pair_id": "P005",
+    "variant": "paraphrase",
+    "question": "what features does this model actually have?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C006",
+    "pair_id": "P006",
+    "variant": "original",
+    "question": "Recognize all slot features in the design",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V006",
+    "pair_id": "P006",
+    "variant": "paraphrase",
+    "question": "find the slots but only the open-ended ones",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C007",
+    "pair_id": "P007",
+    "variant": "original",
+    "question": "Distinguish through holes from blind holes",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V007",
+    "pair_id": "P007",
+    "variant": "paraphrase",
+    "question": "show the holes but not the blind ones",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C008",
+    "pair_id": "P008",
+    "variant": "original",
+    "question": "Detect all chamfers and fillets in the model",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V008",
+    "pair_id": "P008",
+    "variant": "paraphrase",
+    "question": "detect chamfers n fillets",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C009",
+    "pair_id": "P009",
+    "variant": "original",
+    "question": "List every counterbored hole in the part",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V009",
+    "pair_id": "P009",
+    "variant": "paraphrase",
+    "question": "list the counterbored holes if there are any",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C010",
+    "pair_id": "P010",
+    "variant": "original",
+    "question": "Find all rib features on this housing",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V010",
+    "pair_id": "P010",
+    "variant": "paraphrase",
+    "question": "can you spot the ribs on this housing?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C011",
+    "pair_id": "P011",
+    "variant": "original",
+    "question": "Recognize the threaded holes in the component",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V011",
+    "pair_id": "P011",
+    "variant": "paraphrase",
+    "question": "find the holes except the unthreaded ones",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C012",
+    "pair_id": "P012",
+    "variant": "original",
+    "question": "Find machinable features from the current axis",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V012",
+    "pair_id": "P012",
+    "variant": "paraphrase",
+    "question": "what can we machine from the current axis?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C013",
+    "pair_id": "P013",
+    "variant": "original",
+    "question": "Identify features that can be machined from the top",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V013",
+    "pair_id": "P013",
+    "variant": "paraphrase",
+    "question": "just show me what's machinable from the top",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C014",
+    "pair_id": "P014",
+    "variant": "original",
+    "question": "Show accessible pockets for 3-axis machining",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V014",
+    "pair_id": "P014",
+    "variant": "paraphrase",
+    "question": "show the 3-axis pockets but only the reachable ones",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C015",
+    "pair_id": "P015",
+    "variant": "original",
+    "question": "Detect all machinable holes in the current setup",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V015",
+    "pair_id": "P015",
+    "variant": "paraphrase",
+    "question": "find machinable holes in cur setup",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C016",
+    "pair_id": "P016",
+    "variant": "original",
+    "question": "Which features require 5-axis machining",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V016",
+    "pair_id": "P016",
+    "variant": "paraphrase",
+    "question": "which features can't be reached without 5-axis?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C017",
+    "pair_id": "P017",
+    "variant": "original",
+    "question": "Find undercut features that need special tooling",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V017",
+    "pair_id": "P017",
+    "variant": "paraphrase",
+    "question": "flag the undercuts if they need special tools",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C018",
+    "pair_id": "P018",
+    "variant": "original",
+    "question": "Identify machinable walls with a minimum thickness of 2mm",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V018",
+    "pair_id": "P018",
+    "variant": "paraphrase",
+    "question": "show machinable walls but only over 2mm thick",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C019",
+    "pair_id": "P019",
+    "variant": "original",
+    "question": "Show features accessible from the current workplane orientation",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V019",
+    "pair_id": "P019",
+    "variant": "paraphrase",
+    "question": "what's reachable from the current workplane?",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C020",
+    "pair_id": "P020",
+    "variant": "original",
+    "question": "Detect machinable regions for the loaded stock",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "V020",
+    "pair_id": "P020",
+    "variant": "paraphrase",
+    "question": "figure out what we can machine on the loaded stock",
+    "ground_truth": "Feature Recognition"
+  },
+  {
+    "id": "C021",
+    "pair_id": "P021",
+    "variant": "original",
+    "question": "Set the workplane on the top face of the part",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V021",
+    "pair_id": "P021",
+    "variant": "paraphrase",
+    "question": "just stick the workplane on the top face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C022",
+    "pair_id": "P022",
+    "variant": "original",
+    "question": "Create a workplane at the highest point of the model",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V022",
+    "pair_id": "P022",
+    "variant": "paraphrase",
+    "question": "can you put the workplane at the highest point?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C023",
+    "pair_id": "P023",
+    "variant": "original",
+    "question": "Place the origin on the upper surface",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V023",
+    "pair_id": "P023",
+    "variant": "paraphrase",
+    "question": "origin on the upper surface",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C024",
+    "pair_id": "P024",
+    "variant": "original",
+    "question": "Align the workplane to the top of the stock",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V024",
+    "pair_id": "P024",
+    "variant": "paraphrase",
+    "question": "line up the workplane with the top of the stock if it's flat",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C025",
+    "pair_id": "P025",
+    "variant": "original",
+    "question": "Put the datum on the top face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V025",
+    "pair_id": "P025",
+    "variant": "paraphrase",
+    "question": "put the datum on top, not the bottom",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C026",
+    "pair_id": "P026",
+    "variant": "original",
+    "question": "Set the workplane at the bottom face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V026",
+    "pair_id": "P026",
+    "variant": "paraphrase",
+    "question": "drop the workplane onto the bottom face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C027",
+    "pair_id": "P027",
+    "variant": "original",
+    "question": "Create a workplane at the lowest point of the model",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V027",
+    "pair_id": "P027",
+    "variant": "paraphrase",
+    "question": "can the workplane go at the lowest point?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C028",
+    "pair_id": "P028",
+    "variant": "original",
+    "question": "Place the origin on the bottom surface",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V028",
+    "pair_id": "P028",
+    "variant": "paraphrase",
+    "question": "origin on the bottom surface",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C029",
+    "pair_id": "P029",
+    "variant": "original",
+    "question": "Align the workplane to the base of the stock",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V029",
+    "pair_id": "P029",
+    "variant": "paraphrase",
+    "question": "align the workplane to the base only if there's a flat bottom",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C030",
+    "pair_id": "P030",
+    "variant": "original",
+    "question": "Put the datum on the lower face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V030",
+    "pair_id": "P030",
+    "variant": "paraphrase",
+    "question": "put the datum on the bottom, not the top",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C031",
+    "pair_id": "P031",
+    "variant": "original",
+    "question": "Set the workplane at the center of the bounding box",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V031",
+    "pair_id": "P031",
+    "variant": "paraphrase",
+    "question": "center the workplane on the bounding box",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C032",
+    "pair_id": "P032",
+    "variant": "original",
+    "question": "Create a workplane at the centroid of the model",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V032",
+    "pair_id": "P032",
+    "variant": "paraphrase",
+    "question": "can you set the workplane at the centroid?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C033",
+    "pair_id": "P033",
+    "variant": "original",
+    "question": "Place the origin at the middle of the part",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V033",
+    "pair_id": "P033",
+    "variant": "paraphrase",
+    "question": "origin at the middle of the part",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C034",
+    "pair_id": "P034",
+    "variant": "original",
+    "question": "Center the workplane on the selected face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V034",
+    "pair_id": "P034",
+    "variant": "paraphrase",
+    "question": "center the workplane on the face if one is selected",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C035",
+    "pair_id": "P035",
+    "variant": "original",
+    "question": "Put the datum at the geometric center",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V035",
+    "pair_id": "P035",
+    "variant": "paraphrase",
+    "question": "put the datum at the center, not on any face",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C036",
+    "pair_id": "P036",
+    "variant": "original",
+    "question": "Create a new 10mm ball nose end mill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V036",
+    "pair_id": "P036",
+    "variant": "paraphrase",
+    "question": "make me a new 10mm ball nose real quick",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C037",
+    "pair_id": "P037",
+    "variant": "original",
+    "question": "Define a 6mm flat end mill tool",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V037",
+    "pair_id": "P037",
+    "variant": "paraphrase",
+    "question": "new 6mm flat endmill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C038",
+    "pair_id": "P038",
+    "variant": "original",
+    "question": "Make a new bull nose cutter with a 1mm corner radius",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V038",
+    "pair_id": "P038",
+    "variant": "paraphrase",
+    "question": "can you create a bull nose with a 1mm corner radius?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C039",
+    "pair_id": "P039",
+    "variant": "original",
+    "question": "Add a new drill of diameter 8mm to the project",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V039",
+    "pair_id": "P039",
+    "variant": "paraphrase",
+    "question": "add an 8mm drill only if we don't have one already",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C040",
+    "pair_id": "P040",
+    "variant": "original",
+    "question": "Create a face mill with a 50mm diameter",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V040",
+    "pair_id": "P040",
+    "variant": "paraphrase",
+    "question": "set up a 50mm face mill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C041",
+    "pair_id": "P041",
+    "variant": "original",
+    "question": "Define a tapered end mill with a 5 degree taper",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V041",
+    "pair_id": "P041",
+    "variant": "paraphrase",
+    "question": "define a tapered end mill, 5 deg taper",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C042",
+    "pair_id": "P042",
+    "variant": "original",
+    "question": "Define a slot drill of 4mm",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V042",
+    "pair_id": "P042",
+    "variant": "paraphrase",
+    "question": "create a slot drill, not a regular drill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C043",
+    "pair_id": "P043",
+    "variant": "original",
+    "question": "Set up a 16mm roughing end mill with 4 flutes",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V043",
+    "pair_id": "P043",
+    "variant": "paraphrase",
+    "question": "make a 16mm roughing mill if the stock is big enough",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C044",
+    "pair_id": "P044",
+    "variant": "original",
+    "question": "Switch the active tool to the 6mm flat end mill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V044",
+    "pair_id": "P044",
+    "variant": "paraphrase",
+    "question": "just switch over to the 6mm flat",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C045",
+    "pair_id": "P045",
+    "variant": "original",
+    "question": "Change the tool to the 10mm ball nose",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V045",
+    "pair_id": "P045",
+    "variant": "paraphrase",
+    "question": "chg tool to 10mm ballnose",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C046",
+    "pair_id": "P046",
+    "variant": "original",
+    "question": "Select the 8mm drill from the tool list",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V046",
+    "pair_id": "P046",
+    "variant": "paraphrase",
+    "question": "can you pick the 8mm drill from the list?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C047",
+    "pair_id": "P047",
+    "variant": "original",
+    "question": "Activate the face mill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V047",
+    "pair_id": "P047",
+    "variant": "paraphrase",
+    "question": "make the face mill active, not the end mill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C048",
+    "pair_id": "P048",
+    "variant": "original",
+    "question": "Set the current tool to tool number 5",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V048",
+    "pair_id": "P048",
+    "variant": "paraphrase",
+    "question": "set the tool to T05 only for this op",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C049",
+    "pair_id": "P049",
+    "variant": "original",
+    "question": "Select tool T03 for finishing",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V049",
+    "pair_id": "P049",
+    "variant": "paraphrase",
+    "question": "use T03 but only for the finishing passes",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C050",
+    "pair_id": "P050",
+    "variant": "original",
+    "question": "Load the chamfer tool from the library",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V050",
+    "pair_id": "P050",
+    "variant": "paraphrase",
+    "question": "grab the chamfer tool from the library",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C051",
+    "pair_id": "P051",
+    "variant": "original",
+    "question": "Generate a roughing toolpath for this pocket",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V051",
+    "pair_id": "P051",
+    "variant": "paraphrase",
+    "question": "just throw a roughing path on this pocket",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C052",
+    "pair_id": "P052",
+    "variant": "original",
+    "question": "Create finishing passes for all vertical walls",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V052",
+    "pair_id": "P052",
+    "variant": "paraphrase",
+    "question": "finish all the walls except the floor",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C053",
+    "pair_id": "P053",
+    "variant": "original",
+    "question": "Make an adaptive clearing toolpath",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V053",
+    "pair_id": "P053",
+    "variant": "paraphrase",
+    "question": "slap an adaptive clearing on there",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C054",
+    "pair_id": "P054",
+    "variant": "original",
+    "question": "Generate drilling operations for all holes",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V054",
+    "pair_id": "P054",
+    "variant": "paraphrase",
+    "question": "drill the holes but only the ones over 8mm",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C055",
+    "pair_id": "P055",
+    "variant": "original",
+    "question": "Create a 3D offset finishing toolpath",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V055",
+    "pair_id": "P055",
+    "variant": "paraphrase",
+    "question": "3d offset finish on the surface",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C056",
+    "pair_id": "P056",
+    "variant": "original",
+    "question": "Generate a toolpath with a 0.5mm stepover",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V056",
+    "pair_id": "P056",
+    "variant": "paraphrase",
+    "question": "gen a toolpath, 0.5 stepover",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C057",
+    "pair_id": "P057",
+    "variant": "original",
+    "question": "Make a rest machining toolpath after roughing",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V057",
+    "pair_id": "P057",
+    "variant": "paraphrase",
+    "question": "can you make a rest machining path after roughing?",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C058",
+    "pair_id": "P058",
+    "variant": "original",
+    "question": "Create spiral entry moves for all pockets",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V058",
+    "pair_id": "P058",
+    "variant": "paraphrase",
+    "question": "add spiral entries to all the pockets",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C059",
+    "pair_id": "P059",
+    "variant": "original",
+    "question": "Generate parallel finishing at 45 degrees",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V059",
+    "pair_id": "P059",
+    "variant": "paraphrase",
+    "question": "parallel finishing at 45 deg",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C060",
+    "pair_id": "P060",
+    "variant": "original",
+    "question": "Generate a constant Z finishing toolpath",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V060",
+    "pair_id": "P060",
+    "variant": "paraphrase",
+    "question": "make a constant Z finish but skip the flats",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C061",
+    "pair_id": "P061",
+    "variant": "original",
+    "question": "Create radial finishing for cylindrical surfaces",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V061",
+    "pair_id": "P061",
+    "variant": "paraphrase",
+    "question": "can we get radial finishing on the cylindrical faces?",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C062",
+    "pair_id": "P062",
+    "variant": "original",
+    "question": "Generate a steep and shallow strategy for this surface",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V062",
+    "pair_id": "P062",
+    "variant": "paraphrase",
+    "question": "generate steep and shallow only where the wall is over 30 degrees",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C063",
+    "pair_id": "P063",
+    "variant": "original",
+    "question": "Make a pencil milling toolpath for internal corners",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V063",
+    "pair_id": "P063",
+    "variant": "paraphrase",
+    "question": "could you pencil mill the internal corners?",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C064",
+    "pair_id": "P064",
+    "variant": "original",
+    "question": "Create a raster finishing toolpath",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V064",
+    "pair_id": "P064",
+    "variant": "paraphrase",
+    "question": "raster finish pass",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C065",
+    "pair_id": "P065",
+    "variant": "original",
+    "question": "Make a swarf finishing toolpath for the walls",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V065",
+    "pair_id": "P065",
+    "variant": "paraphrase",
+    "question": "swarf finish the walls but not the base",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C066",
+    "pair_id": "P066",
+    "variant": "original",
+    "question": "Generate a slot milling operation for this channel",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V066",
+    "pair_id": "P066",
+    "variant": "paraphrase",
+    "question": "mill this channel as a slot",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C067",
+    "pair_id": "P067",
+    "variant": "original",
+    "question": "Create a helical drilling toolpath for the large bore",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V067",
+    "pair_id": "P067",
+    "variant": "paraphrase",
+    "question": "helical drill the big bore if it's too wide to plunge",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C068",
+    "pair_id": "P068",
+    "variant": "original",
+    "question": "Generate a chamfer machining toolpath",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V068",
+    "pair_id": "P068",
+    "variant": "paraphrase",
+    "question": "make a chamfer toolpath, not a fillet one",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C069",
+    "pair_id": "P069",
+    "variant": "original",
+    "question": "Find all pockets and generate roughing toolpaths for them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V069",
+    "pair_id": "P069",
+    "variant": "paraphrase",
+    "question": "find the pockets and just rough em all out",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C070",
+    "pair_id": "P070",
+    "variant": "original",
+    "question": "Recognize holes and create drilling operations automatically",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V070",
+    "pair_id": "P070",
+    "variant": "paraphrase",
+    "question": "can you detect the holes and drill them automatically?",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C071",
+    "pair_id": "P071",
+    "variant": "original",
+    "question": "Identify machinable features and generate all necessary toolpaths",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V071",
+    "pair_id": "P071",
+    "variant": "paraphrase",
+    "question": "recognize machinable feats + gen all toolpaths",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C072",
+    "pair_id": "P072",
+    "variant": "original",
+    "question": "Detect all slots and mill them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V072",
+    "pair_id": "P072",
+    "variant": "paraphrase",
+    "question": "find the slots and mill only the through ones",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C073",
+    "pair_id": "P073",
+    "variant": "original",
+    "question": "Find the bosses and create finishing passes around them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V073",
+    "pair_id": "P073",
+    "variant": "paraphrase",
+    "question": "detect the bosses and finish around them, not over them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C074",
+    "pair_id": "P074",
+    "variant": "original",
+    "question": "Identify all holes and drill them with the right cycle",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V074",
+    "pair_id": "P074",
+    "variant": "paraphrase",
+    "question": "find the holes and drill them if they're deeper than 5mm",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C075",
+    "pair_id": "P075",
+    "variant": "original",
+    "question": "Recognize the flat regions and face mill them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "V075",
+    "pair_id": "P075",
+    "variant": "paraphrase",
+    "question": "spot the flat areas and face mill them",
+    "ground_truth": "Toolpath Generation"
+  },
+  {
+    "id": "C076",
+    "pair_id": "P076",
+    "variant": "original",
+    "question": "Simulate the roughing toolpath",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V076",
+    "pair_id": "P076",
+    "variant": "paraphrase",
+    "question": "just run the roughing sim real quick",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C077",
+    "pair_id": "P077",
+    "variant": "original",
+    "question": "Play the finishing operation to check for collisions",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V077",
+    "pair_id": "P077",
+    "variant": "paraphrase",
+    "question": "can you play the finishing op to check for crashes?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C078",
+    "pair_id": "P078",
+    "variant": "original",
+    "question": "Verify the rest machining toolpath with simulation",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V078",
+    "pair_id": "P078",
+    "variant": "paraphrase",
+    "question": "sim the rest machining path but only flag real gouges",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C079",
+    "pair_id": "P079",
+    "variant": "original",
+    "question": "Run a collision check on all toolpaths",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V079",
+    "pair_id": "P079",
+    "variant": "paraphrase",
+    "question": "collision check on all tps",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C080",
+    "pair_id": "P080",
+    "variant": "original",
+    "question": "Simulate the tool motion for the drilling cycle",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V080",
+    "pair_id": "P080",
+    "variant": "paraphrase",
+    "question": "show the tool motion for the drilling cycle",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C081",
+    "pair_id": "P081",
+    "variant": "original",
+    "question": "Check for gouges in the finishing pass",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V081",
+    "pair_id": "P081",
+    "variant": "paraphrase",
+    "question": "check for gouges but ignore the lead moves",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C082",
+    "pair_id": "P082",
+    "variant": "original",
+    "question": "Play through the toolpath step by step",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V082",
+    "pair_id": "P082",
+    "variant": "paraphrase",
+    "question": "step me through the toolpath one move at a time",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C083",
+    "pair_id": "P083",
+    "variant": "original",
+    "question": "Simulate the holder for collision with the part",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V083",
+    "pair_id": "P083",
+    "variant": "paraphrase",
+    "question": "does the holder crash into the part anywhere?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C084",
+    "pair_id": "P084",
+    "variant": "original",
+    "question": "Open ViewMill to check the toolpath result",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V084",
+    "pair_id": "P084",
+    "variant": "paraphrase",
+    "question": "pop open viewmill and show me the result",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C085",
+    "pair_id": "P085",
+    "variant": "original",
+    "question": "Run a ViewMill simulation for quality inspection",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V085",
+    "pair_id": "P085",
+    "variant": "paraphrase",
+    "question": "can we run viewmill for a quality check?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C086",
+    "pair_id": "P086",
+    "variant": "original",
+    "question": "Show the machined stock in ViewMill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V086",
+    "pair_id": "P086",
+    "variant": "paraphrase",
+    "question": "show the machined stock in viewmill, not the paths",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C087",
+    "pair_id": "P087",
+    "variant": "original",
+    "question": "Turn on ViewMill and simulate material removal",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V087",
+    "pair_id": "P087",
+    "variant": "paraphrase",
+    "question": "viewmill material removal sim",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C088",
+    "pair_id": "P088",
+    "variant": "original",
+    "question": "Compare the ViewMill result against the CAD model",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V088",
+    "pair_id": "P088",
+    "variant": "paraphrase",
+    "question": "in viewmill, compare against the CAD only if there's overcut",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C089",
+    "pair_id": "P089",
+    "variant": "original",
+    "question": "Check the surface finish in ViewMill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V089",
+    "pair_id": "P089",
+    "variant": "paraphrase",
+    "question": "check the surface finish over in viewmill",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C090",
+    "pair_id": "P090",
+    "variant": "original",
+    "question": "Use ViewMill to detect any remaining stock",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V090",
+    "pair_id": "P090",
+    "variant": "paraphrase",
+    "question": "use viewmill to find leftover stock, ignore the finished faces",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C091",
+    "pair_id": "P091",
+    "variant": "original",
+    "question": "Generate NC code for this toolpath",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V091",
+    "pair_id": "P091",
+    "variant": "paraphrase",
+    "question": "just spit out the NC code for this",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C092",
+    "pair_id": "P092",
+    "variant": "original",
+    "question": "Export G-code using the Fanuc post processor",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V092",
+    "pair_id": "P092",
+    "variant": "paraphrase",
+    "question": "can you post this with the fanuc processor?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C093",
+    "pair_id": "P093",
+    "variant": "original",
+    "question": "Create the CNC program for this operation",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V093",
+    "pair_id": "P093",
+    "variant": "paraphrase",
+    "question": "gen the cnc program",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C094",
+    "pair_id": "P094",
+    "variant": "original",
+    "question": "Post process all toolpaths into a single NC file",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V094",
+    "pair_id": "P094",
+    "variant": "paraphrase",
+    "question": "post all the toolpaths but only the calculated ones",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C095",
+    "pair_id": "P095",
+    "variant": "original",
+    "question": "Output the NC program for a Heidenhain controller",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V095",
+    "pair_id": "P095",
+    "variant": "paraphrase",
+    "question": "output for heidenhain if that's our controller",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C096",
+    "pair_id": "P096",
+    "variant": "original",
+    "question": "Show the front view",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V096",
+    "pair_id": "P096",
+    "variant": "paraphrase",
+    "question": "flip to the front view",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C097",
+    "pair_id": "P097",
+    "variant": "original",
+    "question": "Delete all toolpaths",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V097",
+    "pair_id": "P097",
+    "variant": "paraphrase",
+    "question": "del all tps",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C098",
+    "pair_id": "P098",
+    "variant": "original",
+    "question": "Zoom to fit the model",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V098",
+    "pair_id": "P098",
+    "variant": "paraphrase",
+    "question": "can you zoom to fit everything?",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C099",
+    "pair_id": "P099",
+    "variant": "original",
+    "question": "Calculate all toolpaths in the project",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V099",
+    "pair_id": "P099",
+    "variant": "paraphrase",
+    "question": "recalc all the toolpaths in the project",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "C100",
+    "pair_id": "P100",
+    "variant": "original",
+    "question": "Save the current project",
+    "ground_truth": "PowerMILL Command"
+  },
+  {
+    "id": "V100",
+    "pair_id": "P100",
+    "variant": "paraphrase",
+    "question": "save this before we lose it, not as a copy",
+    "ground_truth": "PowerMILL Command"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "strategy": "zero_shot",
+  "level": "category",
+  "variants": [
+    {
+      "profile": "standard",
+      "models": [
+        "GPT-4o",
+        "GPT-5",
+        "Gemini 3.7 Flash",
+        "Llama 3.1 70B"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify the following CAD/CAM question into exactly one of these 3 categories:\n1. Feature Recognition - identifying or recognizing geometric / machinable features\n2. Toolpath Generation - creating or generating CNC toolpaths (including feature+toolpath)\n3. PowerMILL Command - workplane/coordinate setup, tool creation or selection, simulation (toolpath or ViewMill), NC/G-code post-processing, or general commands (view, save, calculate, delete)\n\nQuestion: \"{question}\"\n\nReturn only the exact category name from the list above.",
+      "example_questions": []
+    },
+    {
+      "profile": "claude_final",
+      "models": [
+        "Claude Sonnet 4.5"
+      ],
+      "system_prompt": null,
+      "user_prompt": "Classify the following CAD/CAM question into exactly one of these 3 categories:\n1. Feature Recognition - identifying or recognizing geometric / machinable features\n2. Toolpath Generation - creating or generating CNC toolpaths (including feature+toolpath)\n3. PowerMILL Command - workplane/coordinate setup, tool creation or selection, simulation (toolpath or ViewMill), NC/G-code post-processing, or general commands (view, save, calculate, delete)\n\nQuestion: \"{question}\"\n\nReturn exactly one line and nothing else.\nThe line must be exactly one of:\nFINAL: Feature Recognition\nFINAL: Toolpath Generation\nFINAL: PowerMILL Command",
+      "example_questions": []
+    }
+  ]
+}
