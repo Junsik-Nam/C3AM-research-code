@@ -101,6 +101,8 @@ See `preprocessing/README.md` for CAD-to-graph preprocessing instructions,
 
 ## License
 
-No software/data license is assigned by this repository package. Before public
-release, add the license terms appropriate for the code, ontology, example
-data, and any separately released dataset.
+The source code in this repository is released under the
+[MIT License](LICENSE).
+
+Third-party datasets and software remain subject to their
+respective licenses.
