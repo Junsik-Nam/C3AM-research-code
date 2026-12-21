@@ -1,0 +1,37 @@
+{
+  "templates": {
+    "ground_truth_sparql": "\n        PREFIX ex: <http://example.org/cam#>\n        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\n        SELECT ?featureName ?opName ?toolDia ?feed ?rpm\n        WHERE {{\n            BIND(ex:{feature_name} AS ?feature)\n            BIND(\"{feature_name}\" AS ?featureName)\n\n            ?feature ex:hasOperation ?op .\n            ?op ex:usesTool ?tool ;\n                ex:usesCondition ?cc .\n\n            OPTIONAL {{ ?op rdfs:label ?opName . }}\n            BIND(COALESCE(?opName, STRAFTER(STR(?op), \"#\")) AS ?resolvedOpName)\n\n            ?tool ex:toolDiameter ?toolDia .\n            ?cc ex:feed ?feed ;\n                ex:spindleRPM ?rpm .\n        }}\n        ORDER BY ?resolvedOpName\n        ",
+    "answer_user": "You are a CNC machining expert.\n\nUser question: {query_text}\n\nPlease recommend machining conditions for this feature.\n\nAnswer in the following format:\n\nFeature: [Feature Type]\nMachining Operations:\n1. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n2. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n\nNotes: [Any additional information if needed]\n",
+    "answer_system": "You are a CNC machining expert.",
+    "answer_user_gpt5": "You are a CNC machining expert.\n\nUser question: {query_text}\n\nPlease recommend machining conditions for this feature.\n\nAnswer in the following format:\n\nFeature: [Feature Type]\nMachining Operations:\n1. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n2. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n\nNotes: [Any additional information if needed]\n\nIMPORTANT: Each machining operation must be written on one line using exactly: Operation Name: Tool φ[number]mm, Feed [number]mm/min, RPM [number]\n",
+    "answer_system_gpt5": "You are a CNC machining expert. Follow instructions precisely and provide complete parameter sets.",
+    "answer_user_claude_sonnet45": "You are a CNC machining expert.\n\nUser question: {query_text}\n\nPlease recommend machining conditions for this feature.\n\nAnswer in the following format:\n\nFeature: [Feature Type]\nMachining Operations:\n1. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n2. [Operation Name]: Tool φ[diameter]mm, Feed [value]mm/min, RPM [value]\n\nNotes: [Any additional information if needed]\n\nIMPORTANT: Each machining operation must be written on one line using exactly:\nOperation Name: Tool φ[number]mm, Feed [number]mm/min, RPM [number]\n"
+  },
+  "by_model": {
+    "gpt4o": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system"
+    },
+    "gpt5": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "answer_user": "answer_user_gpt5",
+      "answer_system": "answer_system_gpt5"
+    },
+    "claude_sonnet45": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "answer_user": "answer_user_claude_sonnet45",
+      "answer_system": "answer_system_gpt5"
+    },
+    "gemini37_flash": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "answer_user": "answer_user_claude_sonnet45",
+      "answer_system": "answer_system_gpt5"
+    },
+    "llama31_70b": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "answer_system": "answer_system_gpt5",
+      "answer_user": "answer_user_claude_sonnet45"
+    }
+  }
+}

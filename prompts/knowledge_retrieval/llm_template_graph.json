@@ -1,0 +1,54 @@
+{
+  "templates": {
+    "ground_truth_sparql": "\n    PREFIX ex: <http://example.org/cam#>\n    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\n    SELECT ?featureName ?opName ?resolvedOpName ?toolDia ?feed ?rpm ?stepover ?stepdown\n    WHERE {{\n        BIND(ex:{feature_name} AS ?feature)\n        BIND(\"{feature_name}\" AS ?featureName)\n\n        ?feature ex:hasOperation ?op .\n        ?op ex:usesTool ?tool ;\n            ex:usesCondition ?cc .\n\n        OPTIONAL {{ ?op rdfs:label ?opName . }}\n        BIND(COALESCE(?opName, STRAFTER(STR(?op), \"#\")) AS ?resolvedOpName)\n\n        ?tool ex:toolDiameter ?toolDia .\n        ?cc ex:feed ?feed ;\n            ex:spindleRPM ?rpm .\n\n        OPTIONAL {{ ?cc ex:stepover ?stepover . }}\n        OPTIONAL {{ ?cc ex:stepdown ?stepdown . }}\n    }}\n    ORDER BY ?resolvedOpName\n    ",
+    "stage1_user": "You are a CNC machining expert. Extract structured information from the user's query.\n\nUser Query: \"{query_text}\"\n\nAllowed feature types:\n- Through_Hole\n- Blind_Hole\n- Rectangular_Pocket\n- Circular_End_Pocket\n\nDimension mapping:\n- Through_Hole / Blind_Hole / Circular_End_Pocket:\n  diameter = feature diameter in mm\n  depth = feature depth in mm if supplied\n- Rectangular_Pocket:\n  sizeX = first planar size in mm\n  sizeY = second planar size in mm\n  depth = pocket depth in mm if supplied\n\nReturn ONLY one valid JSON object:\n{{\n  \"feature_type\": \"Through_Hole\" | \"Blind_Hole\" | \"Rectangular_Pocket\" | \"Circular_End_Pocket\",\n  \"diameter\": number or null,\n  \"depth\": number or null,\n  \"sizeX\": number or null,\n  \"sizeY\": number or null\n}}\n\nDo not add markdown or explanation.",
+    "stage1_system": "Extract structured information from CNC machining queries. Return only valid JSON.",
+    "retrieval_sparql": "\n    PREFIX ex: <http://example.org/cam#>\n    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\n    SELECT ?featureName ?opName ?resolvedOpName ?opType\n           ?toolDia ?feed ?rpm ?stepover ?stepdown ?distance\n    WHERE {{\n        ?feature a ex:{feature_type} .\n        {geometry_triples}\n\n        {filter_text}\n\n        ?feature ex:hasOperation ?operation .\n        ?operation ex:usesTool ?tool ;\n                   ex:usesCondition ?condition ;\n                   a ?opType .\n\n        {op_filter}\n\n        ?tool ex:toolDiameter ?toolDia .\n        ?condition ex:feed ?feed ;\n                   ex:spindleRPM ?rpm .\n\n        OPTIONAL {{ ?condition ex:stepover ?stepover . }}\n        OPTIONAL {{ ?condition ex:stepdown ?stepdown . }}\n        OPTIONAL {{ ?operation rdfs:label ?opName . }}\n\n        BIND(COALESCE(?opName, STRAFTER(STR(?operation), \"#\")) AS ?resolvedOpName)\n        BIND(STRAFTER(STR(?feature), \"#\") AS ?featureName)\n        BIND(({distance_expr}) AS ?distance)\n    }}\n    ORDER BY ?distance ?featureName ?resolvedOpName\n    LIMIT 100\n    ",
+    "answer_user": "You are a CNC machining expert.\n\n{value_0}\n\nUser Request:\n{query_text}\n\nSTRICT STRUCTURED TEMPLATE RULES:\n1. Recommend EXACTLY {value_2} machining operations.\n2. Use EXACTLY the retrieved operation names and EXACTLY the retrieved order.\n3. Use the database values as validated reference parameters.\n4. Adjust values only when needed for the requested dimensions while preserving the database pattern.\n5. Do NOT add optional or extra machining operations.\n6. For drilling operations, Stepover must be 0 mm.\n7. Output only the required section below. Do not add Notes or alternate parameter sets.\n\nRequired Output:\nMachining Operations:\n{value_3}\n",
+    "answer_system": "You are a CNC machining expert. Follow the provided structured template exactly.",
+    "stage1_system_llama31_70b": "Extract structured information from CNC machining queries. Return only one valid JSON object and no explanation.",
+    "answer_system_llama31_70b": "You are a CNC machining expert. Follow the provided structured template exactly. Output only the required Machining Operations section."
+  },
+  "by_model": {
+    "gpt4o": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "stage1_user": "stage1_user",
+      "stage1_system": "stage1_system",
+      "retrieval_sparql": "retrieval_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system"
+    },
+    "gpt5": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "stage1_user": "stage1_user",
+      "stage1_system": "stage1_system",
+      "retrieval_sparql": "retrieval_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system"
+    },
+    "claude_sonnet45": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "stage1_user": "stage1_user",
+      "stage1_system": "stage1_system",
+      "retrieval_sparql": "retrieval_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system"
+    },
+    "gemini37_flash": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "stage1_user": "stage1_user",
+      "stage1_system": "stage1_system",
+      "retrieval_sparql": "retrieval_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system"
+    },
+    "llama31_70b": {
+      "ground_truth_sparql": "ground_truth_sparql",
+      "stage1_user": "stage1_user",
+      "stage1_system": "stage1_system_llama31_70b",
+      "retrieval_sparql": "retrieval_sparql",
+      "answer_user": "answer_user",
+      "answer_system": "answer_system_llama31_70b"
+    }
+  }
+}

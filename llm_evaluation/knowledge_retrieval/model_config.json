@@ -1,0 +1,143 @@
+{
+  "gpt4o": {
+    "identifier": "gpt-4o",
+    "runs": 5,
+    "configurations": {
+      "llm_only": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "answer_max_tokens": 1500
+      },
+      "llm_graph": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "stage1_max_tokens": 1500,
+        "answer_max_tokens": 1500
+      },
+      "llm_template_graph": {
+        "delay_seconds": 0,
+        "temperature": 0.0,
+        "geometry_tolerance": 0.3,
+        "stage1_max_tokens": 300,
+        "answer_max_tokens": 1500
+      }
+    },
+    "key_env": "OPENAI_API_KEY"
+  },
+  "gpt5": {
+    "identifier": "gpt-5-2025-08-07",
+    "runs": 5,
+    "configurations": {
+      "llm_only": {
+        "delay_seconds": 1,
+        "answer_max_completion_tokens": 8000
+      },
+      "llm_graph": {
+        "delay_seconds": 1,
+        "reasoning_effort": "minimal",
+        "stage1_max_output_tokens": 2500,
+        "answer_max_output_tokens": 1200
+      },
+      "llm_template_graph": {
+        "delay_seconds": 0,
+        "geometry_tolerance": 0.3,
+        "reasoning_effort": "minimal",
+        "stage1_max_output_tokens": 2500,
+        "answer_max_output_tokens": 1200
+      }
+    },
+    "key_env": "OPENAI_API_KEY"
+  },
+  "claude_sonnet45": {
+    "identifier": "claude-sonnet-4-5",
+    "runs": 5,
+    "configurations": {
+      "llm_only": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "answer_max_tokens": 4000
+      },
+      "llm_graph": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "stage1_max_tokens": 1500,
+        "answer_max_tokens": 1500
+      },
+      "llm_template_graph": {
+        "delay_seconds": 0,
+        "temperature": 0.0,
+        "geometry_tolerance": 0.3,
+        "stage1_max_tokens": 300,
+        "answer_max_tokens": 1500
+      }
+    },
+    "key_env": "ANTHROPIC_API_KEY"
+  },
+  "gemini37_flash": {
+    "identifier": "gemini-3.7-flash",
+    "runs": 5,
+    "configurations": {
+      "llm_only": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "answer_max_output_tokens": 4000
+      },
+      "llm_graph": {
+        "delay_seconds": 1,
+        "temperature": 0.0,
+        "stage1_max_output_tokens": 1500,
+        "answer_max_output_tokens": 1500
+      },
+      "llm_template_graph": {
+        "delay_seconds": 0,
+        "temperature": 0.0,
+        "geometry_tolerance": 0.3,
+        "stage1_max_output_tokens": 512,
+        "stage1_response_mime_type": "application/json",
+        "answer_max_output_tokens": 1500
+      }
+    },
+    "key_env": "GOOGLE_API_KEY"
+  },
+  "llama31_70b": {
+    "identifier": "meta-llama/Llama-3.1-70B-Instruct-local-4bit",
+    "runs": 5,
+    "configurations": {
+      "llm_only": {
+        "delay_seconds": 0,
+        "do_sample": false,
+        "use_cache": true,
+        "answer_max_new_tokens": 1024
+      },
+      "llm_graph": {
+        "delay_seconds": 0,
+        "do_sample": false,
+        "use_cache": true,
+        "stage1_max_new_tokens": 1500,
+        "answer_max_new_tokens": 1500
+      },
+      "llm_template_graph": {
+        "delay_seconds": 0,
+        "geometry_tolerance": 0.3,
+        "do_sample": false,
+        "use_cache": true,
+        "stage1_max_new_tokens": 256,
+        "answer_max_new_tokens": 1500
+      }
+    },
+    "repository": "meta-llama/Llama-3.1-70B-Instruct",
+    "revision": "1605565b47bb9346c5515c34102e054115b4f98b",
+    "quantization": {
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_use_double_quant": true,
+      "bnb_4bit_compute_dtype": "bfloat16"
+    },
+    "device_map": "auto",
+    "max_memory": {
+      "0": "44GiB",
+      "1": "44GiB",
+      "cpu": "100GiB"
+    }
+  }
+}
