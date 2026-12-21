@@ -1,0 +1,1402 @@
+[
+  {
+    "test_id": 1,
+    "user_request": "Show the front view of the model",
+    "expected_command": "ROTATE TRANSFORM FRONT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 2,
+    "user_request": "Create an end mill tool",
+    "expected_command": "CREATE TOOL; ENDMILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 3,
+    "user_request": "Set tool diameter to 10mm",
+    "expected_command": "EDIT TOOL ; DIAMETER \"10\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 4,
+    "user_request": "Show wireframe display mode",
+    "expected_command": "VIEW MODEL ; WIREFRAME ON",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 5,
+    "user_request": "Delete selected toolpath",
+    "expected_command": "DELETE TOOLPATH ; SELECTED",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 6,
+    "user_request": "Create a block",
+    "expected_command": "FORM BLOCK",
+    "category": "Block",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 7,
+    "user_request": "Draw toolpath",
+    "expected_command": "DRAW TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 8,
+    "user_request": "Select all model",
+    "expected_command": "EDIT MODEL ; SELECT ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 9,
+    "user_request": "Show the left view",
+    "expected_command": "ROTATE TRANSFORM LEFT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 10,
+    "user_request": "Show the top view",
+    "expected_command": "ROTATE TRANSFORM TOP",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 11,
+    "user_request": "Create a ball nose tool",
+    "expected_command": "CREATE TOOL; BALLNOSED",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 12,
+    "user_request": "Set spindle speed to 3000 RPM",
+    "expected_command": "EDIT TOOL ; SPEED \"3000\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 13,
+    "user_request": "Set feed rate to 500mm/min",
+    "expected_command": "EDIT TOOL ; FEEDRATE \"500\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 14,
+    "user_request": "Show shaded display mode",
+    "expected_command": "VIEW MODEL ; SHADE NORMAL",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 15,
+    "user_request": "Activate tool number 5",
+    "expected_command": "ACTIVATE TOOL \"5\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 16,
+    "user_request": "Create a workplane",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 17,
+    "user_request": "Delete all toolpaths",
+    "expected_command": "DELETE TOOLPATH ; ALL",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 18,
+    "user_request": "Show isometric view",
+    "expected_command": "ROTATE TRANSFORM ISO1",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 19,
+    "user_request": "Create a face mill tool",
+    "expected_command": "CREATE TOOL; FACEMILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 20,
+    "user_request": "Set tool length to 75mm",
+    "expected_command": "EDIT TOOL ; LENGTH \"75\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 21,
+    "user_request": "Show the back view",
+    "expected_command": "ROTATE TRANSFORM BACK",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 22,
+    "user_request": "Create a drill tool",
+    "expected_command": "CREATE TOOL; DRILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 23,
+    "user_request": "Calculate toolpath",
+    "expected_command": "CALCULATE TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 24,
+    "user_request": "Show the bottom view",
+    "expected_command": "ROTATE TRANSFORM BOTTOM",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 25,
+    "user_request": "Set tool tip radius to 5mm",
+    "expected_command": "EDIT TOOL ; TIP_RADIUS \"5\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 26,
+    "user_request": "Delete the active tool",
+    "expected_command": "DELETE TOOL ; ACTIVE",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 27,
+    "user_request": "Show rainbow shaded mode",
+    "expected_command": "VIEW MODEL ; SHADE RAINBOW",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 28,
+    "user_request": "Create a tap tool",
+    "expected_command": "CREATE TOOL; TAP",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 29,
+    "user_request": "Set number of flutes to 4",
+    "expected_command": "EDIT TOOL ; NUMBER_OF_FLUTES \"4\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 30,
+    "user_request": "Deselect all",
+    "expected_command": "DESELECT ALL",
+    "category": "General",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 31,
+    "user_request": "Create a chamfer mill tool",
+    "expected_command": "CREATE TOOL; CHAMFERMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 32,
+    "user_request": "Set coolant on",
+    "expected_command": "EDIT TOOL ; COOLANT ON",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 33,
+    "user_request": "Verify toolpath",
+    "expected_command": "VERIFY TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 34,
+    "user_request": "Reset block to stock",
+    "expected_command": "FORM BLOCK ; RESET",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 35,
+    "user_request": "Show right view",
+    "expected_command": "ROTATE TRANSFORM RIGHT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 36,
+    "user_request": "Set holder diameter to 40mm",
+    "expected_command": "EDIT TOOL ; HOLDER_DIAMETER \"40\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 37,
+    "user_request": "Create a reamer tool",
+    "expected_command": "CREATE TOOL; REAMER",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 38,
+    "user_request": "Set plunge rate to 200mm/min",
+    "expected_command": "EDIT TOOL ; PLUNGE_RATE \"200\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 39,
+    "user_request": "Duplicate active toolpath",
+    "expected_command": "COPY TOOLPATH ; ACTIVE",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 40,
+    "user_request": "Show tool axis",
+    "expected_command": "VIEW TOOLAXIS ON",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 41,
+    "user_request": "Create a taper mill tool",
+    "expected_command": "CREATE TOOL; TAPERMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 42,
+    "user_request": "Set tool overhang to 100mm",
+    "expected_command": "EDIT TOOL ; OVERHANG \"100\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 43,
+    "user_request": "Export NC code",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 44,
+    "user_request": "Rename active tool to Roughing_10mm",
+    "expected_command": "RENAME TOOL ; ACTIVE \"Roughing_10mm\"",
+    "category": "Tool",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 45,
+    "user_request": "Set step down to 2mm",
+    "expected_command": "EDIT PAR 'StepDown' \"2\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 46,
+    "user_request": "Set step over to 60 percent",
+    "expected_command": "EDIT PAR 'StepOver' \"60\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 47,
+    "user_request": "Create a torus tool",
+    "expected_command": "CREATE TOOL; TORUS",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 48,
+    "user_request": "Set corner radius to 3mm",
+    "expected_command": "EDIT TOOL ; CORNER_RADIUS \"3\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 49,
+    "user_request": "Fit view to screen",
+    "expected_command": "DISPLAY FIT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 50,
+    "user_request": "Create a thread mill tool",
+    "expected_command": "CREATE TOOL; THREADMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 51,
+    "user_request": "Display the model from the front.",
+    "expected_command": "ROTATE TRANSFORM FRONT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 52,
+    "user_request": "Switch the graphics view to the left side.",
+    "expected_command": "ROTATE TRANSFORM LEFT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 53,
+    "user_request": "Look at the model from above.",
+    "expected_command": "ROTATE TRANSFORM TOP",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 54,
+    "user_request": "Change to the back view.",
+    "expected_command": "ROTATE TRANSFORM BACK",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 55,
+    "user_request": "Display the underside of the model.",
+    "expected_command": "ROTATE TRANSFORM BOTTOM",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 56,
+    "user_request": "Use the right-side view.",
+    "expected_command": "ROTATE TRANSFORM RIGHT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 57,
+    "user_request": "Change to an isometric view.",
+    "expected_command": "ROTATE TRANSFORM ISO1",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 58,
+    "user_request": "Fit the complete model in the graphics window.",
+    "expected_command": "DISPLAY FIT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 59,
+    "user_request": "Reset the scale so the full model fits the view.",
+    "expected_command": "DELETE SCALE",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 60,
+    "user_request": "Turn on wireframe display for the model.",
+    "expected_command": "VIEW MODEL ; WIREFRAME ON",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 61,
+    "user_request": "Use normal shaded display for the model.",
+    "expected_command": "VIEW MODEL ; SHADE NORMAL",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 62,
+    "user_request": "Display the model with rainbow shading.",
+    "expected_command": "VIEW MODEL ; SHADE RAINBOW",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 63,
+    "user_request": "Turn on display of the tool axis.",
+    "expected_command": "VIEW TOOLAXIS ON",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 64,
+    "user_request": "Show a front-facing view of the part.",
+    "expected_command": "ROTATE TRANSFORM FRONT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 65,
+    "user_request": "Rotate the display to the top orientation.",
+    "expected_command": "ROTATE TRANSFORM TOP",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 66,
+    "user_request": "Use the first isometric orientation.",
+    "expected_command": "ROTATE TRANSFORM ISO1",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 67,
+    "user_request": "Fit all visible geometry to the screen.",
+    "expected_command": "DISPLAY FIT",
+    "category": "View",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 68,
+    "user_request": "Show the model in wireframe mode.",
+    "expected_command": "VIEW MODEL ; WIREFRAME ON",
+    "category": "View",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 69,
+    "user_request": "Create a 12 mm end mill tool.",
+    "expected_command": "CREATE TOOL; ENDMILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 70,
+    "user_request": "Create a new ball-nose cutter.",
+    "expected_command": "CREATE TOOL; BALLNOSED",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 71,
+    "user_request": "Create a face milling cutter.",
+    "expected_command": "CREATE TOOL; FACEMILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 72,
+    "user_request": "Create a drilling tool.",
+    "expected_command": "CREATE TOOL; DRILL",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 73,
+    "user_request": "Create a tapping tool.",
+    "expected_command": "CREATE TOOL; TAP",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 74,
+    "user_request": "Create a chamfer milling cutter.",
+    "expected_command": "CREATE TOOL; CHAMFERMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 75,
+    "user_request": "Create a reaming tool.",
+    "expected_command": "CREATE TOOL; REAMER",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 76,
+    "user_request": "Create a taper milling cutter.",
+    "expected_command": "CREATE TOOL; TAPERMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 77,
+    "user_request": "Create a toroidal cutter.",
+    "expected_command": "CREATE TOOL; TORUS",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 78,
+    "user_request": "Create a thread milling cutter.",
+    "expected_command": "CREATE TOOL; THREADMILL",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 79,
+    "user_request": "Create a tip-radiused tool.",
+    "expected_command": "CREATE TOOL; TIPRADIUSED",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 80,
+    "user_request": "Set the active tool diameter to 6 mm.",
+    "expected_command": "EDIT TOOL ; DIAMETER \"6\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 81,
+    "user_request": "Change the tool diameter to 16 mm.",
+    "expected_command": "EDIT TOOL ; DIAMETER \"16\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 82,
+    "user_request": "Set the tool length to 45 mm.",
+    "expected_command": "EDIT TOOL ; LENGTH \"45\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 83,
+    "user_request": "Change the active tool length to 120 mm.",
+    "expected_command": "EDIT TOOL ; LENGTH \"120\"",
+    "category": "Tool",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 84,
+    "user_request": "Set the spindle speed to 4500 RPM.",
+    "expected_command": "EDIT TOOL ; SPEED \"4500\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 85,
+    "user_request": "Use a spindle speed of 8000 RPM.",
+    "expected_command": "EDIT TOOL ; SPEED \"8000\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 86,
+    "user_request": "Set the feed rate to 650 mm/min.",
+    "expected_command": "EDIT TOOL ; FEEDRATE \"650\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 87,
+    "user_request": "Change the feed rate to 1200 mm/min.",
+    "expected_command": "EDIT TOOL ; FEEDRATE \"1200\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 88,
+    "user_request": "Activate tool number 3.",
+    "expected_command": "ACTIVATE TOOL \"3\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 89,
+    "user_request": "Switch to tool number 8.",
+    "expected_command": "ACTIVATE TOOL \"8\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 90,
+    "user_request": "Set the tool tip radius to 2 mm.",
+    "expected_command": "EDIT TOOL ; TIP_RADIUS \"2\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 91,
+    "user_request": "Use a tip radius of 6 mm for the active tool.",
+    "expected_command": "EDIT TOOL ; TIP_RADIUS \"6\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 92,
+    "user_request": "Delete the currently active tool.",
+    "expected_command": "DELETE TOOL ; ACTIVE",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 93,
+    "user_request": "Set the active cutter to 3 flutes.",
+    "expected_command": "EDIT TOOL ; NUMBER_OF_FLUTES \"3\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 94,
+    "user_request": "Set the cutter to 6 flutes.",
+    "expected_command": "EDIT TOOL ; NUMBER_OF_FLUTES \"6\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 95,
+    "user_request": "Turn coolant on for the active tool.",
+    "expected_command": "EDIT TOOL ; COOLANT ON",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 96,
+    "user_request": "Set the holder diameter to 32 mm.",
+    "expected_command": "EDIT TOOL ; HOLDER_DIAMETER \"32\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 97,
+    "user_request": "Change holder diameter to 50 mm.",
+    "expected_command": "EDIT TOOL ; HOLDER_DIAMETER \"50\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 98,
+    "user_request": "Set plunge rate to 150 mm/min.",
+    "expected_command": "EDIT TOOL ; PLUNGE_RATE \"150\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 99,
+    "user_request": "Use a plunge rate of 350 mm/min.",
+    "expected_command": "EDIT TOOL ; PLUNGE_RATE \"350\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 100,
+    "user_request": "Set tool overhang to 80 mm.",
+    "expected_command": "EDIT TOOL ; OVERHANG \"80\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 101,
+    "user_request": "Change the active tool overhang to 125 mm.",
+    "expected_command": "EDIT TOOL ; OVERHANG \"125\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 102,
+    "user_request": "Rename the active tool to Finish_Ball_6mm.",
+    "expected_command": "RENAME TOOL ; ACTIVE \"Finish_Ball_6mm\"",
+    "category": "Tool",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 103,
+    "user_request": "Set the tool corner radius to 1.5 mm.",
+    "expected_command": "EDIT TOOL ; CORNER_RADIUS \"1.5\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 104,
+    "user_request": "Change the corner radius to 4 mm.",
+    "expected_command": "EDIT TOOL ; CORNER_RADIUS \"4\"",
+    "category": "Tool",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 105,
+    "user_request": "Calculate the active toolpath.",
+    "expected_command": "CALCULATE TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 106,
+    "user_request": "Recalculate the toolpath.",
+    "expected_command": "CALCULATE TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 107,
+    "user_request": "Draw the current toolpath.",
+    "expected_command": "DRAW TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 108,
+    "user_request": "Display the active toolpath.",
+    "expected_command": "DRAW TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 109,
+    "user_request": "Hide the current toolpath.",
+    "expected_command": "UNDRAW TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 110,
+    "user_request": "Remove the toolpath from the graphics display.",
+    "expected_command": "UNDRAW TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 111,
+    "user_request": "Delete the selected toolpath.",
+    "expected_command": "DELETE TOOLPATH ; SELECTED",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 112,
+    "user_request": "Remove the currently selected toolpath.",
+    "expected_command": "DELETE TOOLPATH ; SELECTED",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 113,
+    "user_request": "Delete every toolpath in the project.",
+    "expected_command": "DELETE TOOLPATH ; ALL",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 114,
+    "user_request": "Remove all toolpaths.",
+    "expected_command": "DELETE TOOLPATH ; ALL",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 115,
+    "user_request": "Verify the active toolpath.",
+    "expected_command": "VERIFY TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 116,
+    "user_request": "Run toolpath verification.",
+    "expected_command": "VERIFY TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 117,
+    "user_request": "Copy the active toolpath.",
+    "expected_command": "COPY TOOLPATH ; ACTIVE",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 118,
+    "user_request": "Duplicate the current toolpath.",
+    "expected_command": "COPY TOOLPATH ; ACTIVE",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 119,
+    "user_request": "Open collision checking for the toolpath.",
+    "expected_command": "FORM COLLISION",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 120,
+    "user_request": "Check the toolpath for collisions.",
+    "expected_command": "FORM COLLISION",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 121,
+    "user_request": "Show statistics for the toolpath.",
+    "expected_command": "FORM STATISTICS EDIT STATISTICS TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 122,
+    "user_request": "Open the active toolpath statistics.",
+    "expected_command": "FORM STATISTICS EDIT STATISTICS TOOLPATH ;",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 123,
+    "user_request": "Show the toolpath form.",
+    "expected_command": "FORM TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 124,
+    "user_request": "Open the toolpath dialog.",
+    "expected_command": "FORM TOOLPATH",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 125,
+    "user_request": "Turn on toolpath links display.",
+    "expected_command": "SET TOOLPATHLINKS ;",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 126,
+    "user_request": "Hide the toolpath links.",
+    "expected_command": "UNSET TOOLPATHLINKS ;",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 127,
+    "user_request": "Open the toolpath rearrangement list.",
+    "expected_command": "FORM TPLIST",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 128,
+    "user_request": "Rearrange toolpaths using the toolpath list.",
+    "expected_command": "FORM TPLIST",
+    "category": "Toolpath",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 129,
+    "user_request": "Create a new workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 130,
+    "user_request": "Add another workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 131,
+    "user_request": "Make a new coordinate workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 132,
+    "user_request": "Create a workplane for machining setup.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 133,
+    "user_request": "Generate a new workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 134,
+    "user_request": "Insert a workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 135,
+    "user_request": "Delete the active workplane.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 136,
+    "user_request": "Remove the current workplane.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 137,
+    "user_request": "Delete the workplane that is active now.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 138,
+    "user_request": "Remove the active coordinate workplane.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 139,
+    "user_request": "Start workplane creation from the selected top face.",
+    "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 140,
+    "user_request": "Create a workplane using the selected top face.",
+    "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 141,
+    "user_request": "Use the top face selection to define a workplane.",
+    "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 142,
+    "user_request": "Define the workplane from the top face.",
+    "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 143,
+    "user_request": "Create a fresh workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 144,
+    "user_request": "Remove the active workplane from the project.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 145,
+    "user_request": "Set up workplane creation from the top selection.",
+    "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 146,
+    "user_request": "Create a machining workplane.",
+    "expected_command": "CREATE WORKPLANE",
+    "category": "Workplane",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 147,
+    "user_request": "Delete my current workplane.",
+    "expected_command": "DELETE WORKPLANE;",
+    "category": "Workplane",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 148,
+    "user_request": "Open the block form.",
+    "expected_command": "FORM BLOCK",
+    "category": "Block",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 149,
+    "user_request": "Display the block definition form.",
+    "expected_command": "FORM BLOCK",
+    "category": "Block",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 150,
+    "user_request": "Create the stock block using the block form.",
+    "expected_command": "FORM BLOCK",
+    "category": "Block",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 151,
+    "user_request": "Delete the block.",
+    "expected_command": "DELETE BLOCK",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 152,
+    "user_request": "Remove the current block.",
+    "expected_command": "DELETE BLOCK",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 153,
+    "user_request": "Set the block X length to 80 mm.",
+    "expected_command": "EDIT BLOCK XLEN \"80\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 154,
+    "user_request": "Change block X size to 120 mm.",
+    "expected_command": "EDIT BLOCK XLEN \"120\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 155,
+    "user_request": "Set block X length to 250 mm.",
+    "expected_command": "EDIT BLOCK XLEN \"250\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 156,
+    "user_request": "Apply a 2 mm block reset limit.",
+    "expected_command": "EDIT BLOCK RESETLIMIT \"2\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 157,
+    "user_request": "Set the block offset/reset limit to 5 mm.",
+    "expected_command": "EDIT BLOCK RESETLIMIT \"5\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 158,
+    "user_request": "Use a 10 mm reset limit for the block.",
+    "expected_command": "EDIT BLOCK RESETLIMIT \"10\"",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 159,
+    "user_request": "Change the block type to cylinder.",
+    "expected_command": "EDIT BLOCKTYPE CYLINDER",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 160,
+    "user_request": "Use a cylindrical block.",
+    "expected_command": "EDIT BLOCKTYPE CYLINDER",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 161,
+    "user_request": "Make the stock block cylindrical.",
+    "expected_command": "EDIT BLOCKTYPE CYLINDER",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 162,
+    "user_request": "Reset the block to stock.",
+    "expected_command": "FORM BLOCK ; RESET",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 163,
+    "user_request": "Restore the block to the stock definition.",
+    "expected_command": "FORM BLOCK ; RESET",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 164,
+    "user_request": "Open block properties.",
+    "expected_command": "FORM BLOCK",
+    "category": "Block",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 165,
+    "user_request": "Delete the existing block geometry.",
+    "expected_command": "DELETE BLOCK",
+    "category": "Block",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 166,
+    "user_request": "Select all model geometry.",
+    "expected_command": "EDIT MODEL ; SELECT ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 167,
+    "user_request": "Select every model.",
+    "expected_command": "EDIT MODEL ; SELECT ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 168,
+    "user_request": "Select the complete model.",
+    "expected_command": "EDIT MODEL ; SELECT ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 169,
+    "user_request": "Delete the selected model.",
+    "expected_command": "DELETE MODEL SELECTED",
+    "category": "Model",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 170,
+    "user_request": "Remove the selected model geometry.",
+    "expected_command": "DELETE MODEL SELECTED",
+    "category": "Model",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 171,
+    "user_request": "Delete the currently selected model.",
+    "expected_command": "DELETE MODEL SELECTED",
+    "category": "Model",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 172,
+    "user_request": "Draw all entities.",
+    "expected_command": "DRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 173,
+    "user_request": "Show everything.",
+    "expected_command": "DRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 174,
+    "user_request": "Display all project geometry.",
+    "expected_command": "DRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 175,
+    "user_request": "Undraw all entities.",
+    "expected_command": "UNDRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 176,
+    "user_request": "Hide everything in the graphics window.",
+    "expected_command": "UNDRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 177,
+    "user_request": "Remove all geometry from the display.",
+    "expected_command": "UNDRAW ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 178,
+    "user_request": "Select all available model entities.",
+    "expected_command": "EDIT MODEL ; SELECT ALL",
+    "category": "Model",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 179,
+    "user_request": "Delete selected model entities.",
+    "expected_command": "DELETE MODEL SELECTED",
+    "category": "Model",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 180,
+    "user_request": "Write the NC code.",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 181,
+    "user_request": "Export the NC output.",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 182,
+    "user_request": "Generate the NC code file.",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 183,
+    "user_request": "Create a new NC program.",
+    "expected_command": "CREATE NCPROGRAM ; EDIT NCPROGRAM ; QUIT FORM NCTOOLPATH",
+    "category": "NC",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 184,
+    "user_request": "Make a new NC program and open it for editing.",
+    "expected_command": "CREATE NCPROGRAM ; EDIT NCPROGRAM ; QUIT FORM NCTOOLPATH",
+    "category": "NC",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 185,
+    "user_request": "Start a new NC program.",
+    "expected_command": "CREATE NCPROGRAM ; EDIT NCPROGRAM ; QUIT FORM NCTOOLPATH",
+    "category": "NC",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 186,
+    "user_request": "Output the NC code.",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 187,
+    "user_request": "Create an NC program for the current project.",
+    "expected_command": "CREATE NCPROGRAM ; EDIT NCPROGRAM ; QUIT FORM NCTOOLPATH",
+    "category": "NC",
+    "difficulty": "medium"
+  },
+  {
+    "test_id": 188,
+    "user_request": "Write out the NC program code.",
+    "expected_command": "WRITE NC",
+    "category": "NC",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 189,
+    "user_request": "Set the step down to 1 mm.",
+    "expected_command": "EDIT PAR 'StepDown' \"1\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 190,
+    "user_request": "Use a step down of 3 mm.",
+    "expected_command": "EDIT PAR 'StepDown' \"3\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 191,
+    "user_request": "Change the step down to 5 mm.",
+    "expected_command": "EDIT PAR 'StepDown' \"5\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 192,
+    "user_request": "Set axial step down to 0.5 mm.",
+    "expected_command": "EDIT PAR 'StepDown' \"0.5\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 193,
+    "user_request": "Set the step over to 40 percent.",
+    "expected_command": "EDIT PAR 'StepOver' \"40\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 194,
+    "user_request": "Use 50 percent step over.",
+    "expected_command": "EDIT PAR 'StepOver' \"50\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 195,
+    "user_request": "Change the step over to 70 percent.",
+    "expected_command": "EDIT PAR 'StepOver' \"70\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 196,
+    "user_request": "Set radial step over to 80 percent.",
+    "expected_command": "EDIT PAR 'StepOver' \"80\"",
+    "category": "Parameter",
+    "difficulty": "hard"
+  },
+  {
+    "test_id": 197,
+    "user_request": "Clear the current selection.",
+    "expected_command": "DESELECT ALL",
+    "category": "General",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 198,
+    "user_request": "Deselect every selected item.",
+    "expected_command": "DESELECT ALL",
+    "category": "General",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 199,
+    "user_request": "Remove all selections.",
+    "expected_command": "DESELECT ALL",
+    "category": "General",
+    "difficulty": "easy"
+  },
+  {
+    "test_id": 200,
+    "user_request": "Cancel the entire current selection.",
+    "expected_command": "DESELECT ALL",
+    "category": "General",
+    "difficulty": "easy"
+  }
+]

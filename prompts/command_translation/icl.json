@@ -1,0 +1,491 @@
+{
+  "user_template": "You are an Autodesk PowerMill 2025 macro expert.\n\nConvert natural-language requests into PowerMill-style macro command\nrepresentations.\n\nThe following fixed demonstrations define the in-context condition used in this\nbenchmark. The SAME demonstration set is used for every evaluation question.\n\n=== FIXED ICL DEMONSTRATIONS ===\n{examples}\n=== END FIXED ICL DEMONSTRATIONS ===\n\nNow convert the new request.\n\nUser Request: \"{user_request}\"\n\nRequirements:\n- Return ONLY the final command.\n- Do not provide an explanation.\n- Preserve requested numeric values and names exactly.\n- Use PowerMill-style macro command syntax.\n\nPowerMill Command:",
+  "system_by_model": {
+    "llama31_70b": "You are an Autodesk PowerMill 2025 macro expert. Follow the requested output format exactly."
+  },
+  "demonstrations": [
+    {
+      "demo_id": "ICL001",
+      "category": "View",
+      "user_request": "Look at the part straight from the front side.",
+      "expected_command": "ROTATE TRANSFORM FRONT",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL002",
+      "category": "View",
+      "user_request": "Orient the graphics view to the left side of the component.",
+      "expected_command": "ROTATE TRANSFORM LEFT",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL003",
+      "category": "View",
+      "user_request": "Look directly down at the component from above.",
+      "expected_command": "ROTATE TRANSFORM TOP",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL004",
+      "category": "View",
+      "user_request": "Change the graphics orientation to the first isometric view.",
+      "expected_command": "ROTATE TRANSFORM ISO1",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL005",
+      "category": "View",
+      "user_request": "Inspect the component from its rear side.",
+      "expected_command": "ROTATE TRANSFORM BACK",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL006",
+      "category": "View",
+      "user_request": "Orient the camera to look upward from underneath the part.",
+      "expected_command": "ROTATE TRANSFORM BOTTOM",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL007",
+      "category": "View",
+      "user_request": "Switch the graphics orientation to the right-hand side.",
+      "expected_command": "ROTATE TRANSFORM RIGHT",
+      "pattern": "view_orientation"
+    },
+    {
+      "demo_id": "ICL008",
+      "category": "View",
+      "user_request": "Render the current model using wireframe display.",
+      "expected_command": "VIEW MODEL ; WIREFRAME ON",
+      "pattern": "display_mode"
+    },
+    {
+      "demo_id": "ICL009",
+      "category": "View",
+      "user_request": "Render the model with standard shaded surfaces.",
+      "expected_command": "VIEW MODEL ; SHADE NORMAL",
+      "pattern": "display_mode"
+    },
+    {
+      "demo_id": "ICL010",
+      "category": "View",
+      "user_request": "Apply rainbow shading to the displayed model.",
+      "expected_command": "VIEW MODEL ; SHADE RAINBOW",
+      "pattern": "display_mode"
+    },
+    {
+      "demo_id": "ICL011",
+      "category": "View",
+      "user_request": "Show the tool-axis indicator in the graphics window.",
+      "expected_command": "VIEW TOOLAXIS ON",
+      "pattern": "tool_axis_display"
+    },
+    {
+      "demo_id": "ICL012",
+      "category": "View",
+      "user_request": "Fit the complete geometry inside the graphics area.",
+      "expected_command": "DISPLAY FIT",
+      "pattern": "fit_display"
+    },
+    {
+      "demo_id": "ICL013",
+      "category": "View",
+      "user_request": "Reset the current graphics scale.",
+      "expected_command": "DELETE SCALE",
+      "pattern": "zoom_scale_reset"
+    },
+    {
+      "demo_id": "ICL014",
+      "category": "Workplane",
+      "user_request": "Add a fresh workplane to the project.",
+      "expected_command": "CREATE WORKPLANE",
+      "pattern": "object_create"
+    },
+    {
+      "demo_id": "ICL015",
+      "category": "Workplane",
+      "user_request": "Delete the workplane that is currently in use.",
+      "expected_command": "DELETE WORKPLANE;",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL016",
+      "category": "Workplane",
+      "user_request": "Build a workplane using the upper face of the selected geometry.",
+      "expected_command": "MODE WORKPLANE_CREATE ; SELECTION TOP",
+      "pattern": "workplane_from_selection"
+    },
+    {
+      "demo_id": "ICL017",
+      "category": "Block",
+      "user_request": "Open the dialog used to define the machining block.",
+      "expected_command": "FORM BLOCK",
+      "pattern": "form_open"
+    },
+    {
+      "demo_id": "ICL018",
+      "category": "Block",
+      "user_request": "Open the block form and restore its settings.",
+      "expected_command": "FORM BLOCK ; RESET",
+      "pattern": "form_reset"
+    },
+    {
+      "demo_id": "ICL019",
+      "category": "Block",
+      "user_request": "Remove the existing machining block.",
+      "expected_command": "DELETE BLOCK",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL020",
+      "category": "Block",
+      "user_request": "Set the block X dimension to 175 millimeters.",
+      "expected_command": "EDIT BLOCK XLEN \"175\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL021",
+      "category": "Block",
+      "user_request": "Set the block reset limit parameter to 7.",
+      "expected_command": "EDIT BLOCK RESETLIMIT \"7\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL022",
+      "category": "Block",
+      "user_request": "Define the machining block as a cylinder.",
+      "expected_command": "EDIT BLOCKTYPE CYLINDER",
+      "pattern": "block_type"
+    },
+    {
+      "demo_id": "ICL023",
+      "category": "Model",
+      "user_request": "Select all geometry belonging to the model.",
+      "expected_command": "EDIT MODEL ; SELECT ALL",
+      "pattern": "model_selection"
+    },
+    {
+      "demo_id": "ICL024",
+      "category": "Model",
+      "user_request": "Delete the currently selected model geometry.",
+      "expected_command": "DELETE MODEL SELECTED",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL025",
+      "category": "Model",
+      "user_request": "Draw every available entity in the graphics window.",
+      "expected_command": "DRAW ALL",
+      "pattern": "global_display"
+    },
+    {
+      "demo_id": "ICL026",
+      "category": "Model",
+      "user_request": "Hide all entities that are currently displayed.",
+      "expected_command": "UNDRAW ALL",
+      "pattern": "global_display"
+    },
+    {
+      "demo_id": "ICL027",
+      "category": "General",
+      "user_request": "Clear the current selection so that nothing remains selected.",
+      "expected_command": "DESELECT ALL",
+      "pattern": "deselect"
+    },
+    {
+      "demo_id": "ICL028",
+      "category": "NC",
+      "user_request": "Write the NC output for the current program.",
+      "expected_command": "WRITE NC",
+      "pattern": "write_nc"
+    },
+    {
+      "demo_id": "ICL029",
+      "category": "NC",
+      "user_request": "Create an NC program, open it for editing, and close the NC toolpath form.",
+      "expected_command": "CREATE NCPROGRAM ; EDIT NCPROGRAM ; QUIT FORM NCTOOLPATH",
+      "pattern": "compound_nc_program"
+    },
+    {
+      "demo_id": "ICL030",
+      "category": "Parameter",
+      "user_request": "Set the machining StepDown parameter to 4 millimeters.",
+      "expected_command": "EDIT PAR 'StepDown' \"4\"",
+      "pattern": "parameter_edit"
+    },
+    {
+      "demo_id": "ICL031",
+      "category": "Parameter",
+      "user_request": "Set the machining StepOver parameter to 65 percent.",
+      "expected_command": "EDIT PAR 'StepOver' \"65\"",
+      "pattern": "parameter_edit"
+    },
+    {
+      "demo_id": "ICL032",
+      "category": "Tool",
+      "user_request": "Create a standard flat end milling cutter.",
+      "expected_command": "CREATE TOOL; ENDMILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL033",
+      "category": "Tool",
+      "user_request": "Create a ball-nosed milling cutter.",
+      "expected_command": "CREATE TOOL; BALLNOSED",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL034",
+      "category": "Tool",
+      "user_request": "Create a face-milling tool.",
+      "expected_command": "CREATE TOOL; FACEMILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL035",
+      "category": "Tool",
+      "user_request": "Add a drill-type cutter to the active project.",
+      "expected_command": "CREATE TOOL; DRILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL036",
+      "category": "Tool",
+      "user_request": "Create a tip-radiused milling cutter.",
+      "expected_command": "CREATE TOOL; TIPRADIUSED",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL037",
+      "category": "Tool",
+      "user_request": "Add a tap-type cutting tool for threading operations.",
+      "expected_command": "CREATE TOOL; TAP",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL038",
+      "category": "Tool",
+      "user_request": "Generate a cutter intended for chamfer milling.",
+      "expected_command": "CREATE TOOL; CHAMFERMILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL039",
+      "category": "Tool",
+      "user_request": "Add a reamer-type cutting tool.",
+      "expected_command": "CREATE TOOL; REAMER",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL040",
+      "category": "Tool",
+      "user_request": "Create a tapered milling cutter.",
+      "expected_command": "CREATE TOOL; TAPERMILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL041",
+      "category": "Tool",
+      "user_request": "Create a torus-style cutter.",
+      "expected_command": "CREATE TOOL; TORUS",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL042",
+      "category": "Tool",
+      "user_request": "Change the active cutter diameter to 12 millimeters.",
+      "expected_command": "EDIT TOOL ; DIAMETER \"12\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL043",
+      "category": "Tool",
+      "user_request": "Change the active cutter length to 90 millimeters.",
+      "expected_command": "EDIT TOOL ; LENGTH \"90\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL044",
+      "category": "Tool",
+      "user_request": "Set the tool spindle speed to 6000 rpm.",
+      "expected_command": "EDIT TOOL ; SPEED \"6000\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL045",
+      "category": "Tool",
+      "user_request": "Set the cutting feed rate to 900.",
+      "expected_command": "EDIT TOOL ; FEEDRATE \"900\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL046",
+      "category": "Tool",
+      "user_request": "Make tool number 6 the active tool.",
+      "expected_command": "ACTIVATE TOOL \"6\"",
+      "pattern": "tool_activation"
+    },
+    {
+      "demo_id": "ICL047",
+      "category": "Tool",
+      "user_request": "Set the tool tip radius to 4 millimeters.",
+      "expected_command": "EDIT TOOL ; TIP_RADIUS \"4\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL048",
+      "category": "Tool",
+      "user_request": "Delete the active cutting tool.",
+      "expected_command": "DELETE TOOL ; ACTIVE",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL049",
+      "category": "Tool",
+      "user_request": "Configure the cutter with five flutes.",
+      "expected_command": "EDIT TOOL ; NUMBER_OF_FLUTES \"5\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL050",
+      "category": "Tool",
+      "user_request": "Enable coolant for the active tool.",
+      "expected_command": "EDIT TOOL ; COOLANT ON",
+      "pattern": "coolant"
+    },
+    {
+      "demo_id": "ICL051",
+      "category": "Tool",
+      "user_request": "Set the holder diameter to 45 millimeters.",
+      "expected_command": "EDIT TOOL ; HOLDER_DIAMETER \"45\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL052",
+      "category": "Tool",
+      "user_request": "Set the plunge feed rate to 275.",
+      "expected_command": "EDIT TOOL ; PLUNGE_RATE \"275\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL053",
+      "category": "Tool",
+      "user_request": "Set the tool overhang to 110 millimeters.",
+      "expected_command": "EDIT TOOL ; OVERHANG \"110\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL054",
+      "category": "Tool",
+      "user_request": "Rename the active tool as SemiFinish_12mm.",
+      "expected_command": "RENAME TOOL ; ACTIVE \"SemiFinish_12mm\"",
+      "pattern": "rename"
+    },
+    {
+      "demo_id": "ICL055",
+      "category": "Tool",
+      "user_request": "Set the cutter corner radius to 2.5 millimeters.",
+      "expected_command": "EDIT TOOL ; CORNER_RADIUS \"2.5\"",
+      "pattern": "numeric_property_edit"
+    },
+    {
+      "demo_id": "ICL056",
+      "category": "Tool",
+      "user_request": "Create a thread-milling cutter.",
+      "expected_command": "CREATE TOOL; THREADMILL",
+      "pattern": "typed_tool_create"
+    },
+    {
+      "demo_id": "ICL057",
+      "category": "Toolpath",
+      "user_request": "Delete only the toolpath that is currently selected.",
+      "expected_command": "DELETE TOOLPATH ; SELECTED",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL058",
+      "category": "Toolpath",
+      "user_request": "Display the active toolpath in the graphics window.",
+      "expected_command": "DRAW TOOLPATH ;",
+      "pattern": "display"
+    },
+    {
+      "demo_id": "ICL059",
+      "category": "Toolpath",
+      "user_request": "Remove all toolpaths currently stored in the project.",
+      "expected_command": "DELETE TOOLPATH ; ALL",
+      "pattern": "object_delete"
+    },
+    {
+      "demo_id": "ICL060",
+      "category": "Toolpath",
+      "user_request": "Calculate the currently active toolpath.",
+      "expected_command": "CALCULATE TOOLPATH",
+      "pattern": "calculate"
+    },
+    {
+      "demo_id": "ICL061",
+      "category": "Toolpath",
+      "user_request": "Run verification on the active toolpath.",
+      "expected_command": "VERIFY TOOLPATH",
+      "pattern": "verify"
+    },
+    {
+      "demo_id": "ICL062",
+      "category": "Toolpath",
+      "user_request": "Duplicate the currently active toolpath.",
+      "expected_command": "COPY TOOLPATH ; ACTIVE",
+      "pattern": "copy"
+    },
+    {
+      "demo_id": "ICL063",
+      "category": "Toolpath",
+      "user_request": "Hide the active toolpath from the graphics window.",
+      "expected_command": "UNDRAW TOOLPATH ;",
+      "pattern": "display"
+    },
+    {
+      "demo_id": "ICL064",
+      "category": "Toolpath",
+      "user_request": "Open the collision-checking form for the toolpath.",
+      "expected_command": "FORM COLLISION",
+      "pattern": "collision"
+    },
+    {
+      "demo_id": "ICL065",
+      "category": "Toolpath",
+      "user_request": "Open statistics for the active toolpath.",
+      "expected_command": "FORM STATISTICS EDIT STATISTICS TOOLPATH ;",
+      "pattern": "statistics"
+    },
+    {
+      "demo_id": "ICL066",
+      "category": "Toolpath",
+      "user_request": "Open the toolpath form.",
+      "expected_command": "FORM TOOLPATH",
+      "pattern": "form_open"
+    },
+    {
+      "demo_id": "ICL067",
+      "category": "Toolpath",
+      "user_request": "Enable toolpath links.",
+      "expected_command": "SET TOOLPATHLINKS ;",
+      "pattern": "links"
+    },
+    {
+      "demo_id": "ICL068",
+      "category": "Toolpath",
+      "user_request": "Disable toolpath links.",
+      "expected_command": "UNSET TOOLPATHLINKS ;",
+      "pattern": "links"
+    },
+    {
+      "demo_id": "ICL069",
+      "category": "Toolpath",
+      "user_request": "Open the toolpath list form.",
+      "expected_command": "FORM TPLIST",
+      "pattern": "list_form"
+    }
+  ]
+}

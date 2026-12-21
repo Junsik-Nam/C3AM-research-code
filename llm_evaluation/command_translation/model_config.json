@@ -1,0 +1,45 @@
+{
+  "gpt4o": {
+    "model": "gpt-4o",
+    "passes": 5,
+    "temperature": 0,
+    "adapter": "langchain_openai",
+    "adapter_source": "related_cell"
+  },
+  "gpt5": {
+    "model": "gpt-5-2025-08-07",
+    "passes": 5,
+    "temperature": null,
+    "adapter": "openai_responses",
+    "adapter_source": "reconstructed"
+  },
+  "claude_sonnet45": {
+    "model": "claude-sonnet-4-5",
+    "passes": 5,
+    "temperature": 0,
+    "adapter": "anthropic",
+    "adapter_source": "original",
+    "max_tokens": 512
+  },
+  "gemini37_flash": {
+    "model": "gemini-3.7-flash",
+    "passes": 5,
+    "temperature": 0,
+    "adapter": "google_genai",
+    "adapter_source": "reconstructed",
+    "thinking_level": "low"
+  },
+  "llama31_70b": {
+    "model": "meta-llama/Llama-3.1-70B-Instruct",
+    "passes": 5,
+    "temperature": null,
+    "adapter": "transformers",
+    "adapter_source": "original",
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "quantization": "nf4",
+    "double_quant": true,
+    "compute_dtype": "bfloat16",
+    "load_in_4bit": true
+  }
+}

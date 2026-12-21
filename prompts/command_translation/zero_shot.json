@@ -1,0 +1,6 @@
+{
+  "user_template": "You are an Autodesk PowerMill 2025 macro expert.\n\nConvert the following natural-language user request into the most appropriate\nPowerMill-style macro command representation.\n\nUser Request: \"{user_request}\"\n\nRequirements:\n- Return ONLY the final command.\n- Do not provide an explanation.\n- Preserve requested numeric values and names exactly.\n- Use PowerMill-style macro command syntax.\n\nPowerMill Command:",
+  "system_by_model": {
+    "llama31_70b": "You are an Autodesk PowerMill 2025 macro expert. Follow the requested output format exactly."
+  }
+}

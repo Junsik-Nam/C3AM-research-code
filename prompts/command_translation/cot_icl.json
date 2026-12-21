@@ -1,0 +1,7 @@
+{
+  "user_template": "You are an Autodesk PowerMill 2025 macro expert.\n\nUse the following FIXED in-context demonstrations as examples of PowerMill-style\nmacro command patterns. The SAME set is used for every evaluation question.\n\n=== FIXED ICL DEMONSTRATIONS ===\n{examples}\n=== END FIXED ICL DEMONSTRATIONS ===\n\nFor the new request, internally reason about:\n1. the requested action,\n2. the target PowerMill object,\n3. the property or operation,\n4. any required numeric or textual value,\n5. the appropriate command sequence.\n\nDo NOT reveal the reasoning.\n\nUser Request: \"{user_request}\"\n\nReturn ONLY the final command.\n\nPowerMill Command:",
+  "system_by_model": {
+    "llama31_70b": "You are an Autodesk PowerMill 2025 macro expert. Follow the requested output format exactly."
+  },
+  "demonstrations_from": "icl.json"
+}
