@@ -5,6 +5,14 @@ the DGCNN machining-feature recognition workflow reported in the C3AM study,
 together with the released knowledge-graph ontology and a small representative
 example graph.
 
+<p align="center">
+  <img src="assets/c3am-framework.png" alt="C3AM Framework Overview" width="100%">
+</p>
+
+<p align="center">
+  <em>Overview of the C³AM framework for conversational CAD/CAM automation.</em>
+</p>
+
 ## Repository structure
 
 ```text
